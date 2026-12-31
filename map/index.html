@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statewide 3D map and film | Nevada Prison Record</title>
+<meta name="description" content="Every Nevada prison on one 3D map, with a guided tour, a walk through Nevada State Prison and a timeline. Interpretive models, not to measure.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/nevada-prison-record/icon.svg" type="image/svg+xml"><link rel="canonical" href="https://jarretaorcutt.github.io/nevada-prison-record/map/"><link rel="manifest" href="/nevada-prison-record/manifest.webmanifest"><link rel="apple-touch-icon" href="/nevada-prison-record/icon-180.png"><meta name="author" content="Jarret Orcutt"><meta name="apple-mobile-web-app-title" content="Prison Record"><meta property="og:title" content="Statewide 3D map and film"><meta property="og:description" content="Every Nevada prison on one 3D map, with a guided tour, a walk through Nevada State Prison and a timeline. Interpretive models, not to measure."><meta property="og:type" content="website"><meta property="og:url" content="https://jarretaorcutt.github.io/nevada-prison-record/map/"><meta property="og:site_name" content="Nevada Prison Record"><meta property="og:image" content="https://jarretaorcutt.github.io/nevada-prison-record/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nevada Prison Record"><meta name="twitter:card" content="summary_large_image"><script>document.documentElement.className="js"</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600;700&amp;family=Libre+Franklin:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0}h1,h2,h3,p,dl,dd,dt,table,figure{margin:0}button,input{font:inherit;color:inherit}button{background:none;border:0;padding:0;text-align:left;cursor:pointer}a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.pg{font-family:'Libre Franklin','Segoe UI',sans-serif;font-size:17px;line-height:1.5;color:#15181a;background:#fff;overflow-x:clip}h1,h2,h3{font-family:'STIX Two Text',Georgia,serif;letter-spacing:-.012em}h1{font-weight:500;font-size:clamp(36px,4vw,58px);line-height:1.05}h2{font-weight:600;font-size:clamp(26px,2.2vw,34px);line-height:1.15}h3{font-weight:600;font-size:21px;line-height:1.25}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding:14px clamp(18px,4vw,64px)}.br{font:600 23px 'STIX Two Text',Georgia,serif;text-decoration:none;margin-right:auto}.hd nav{display:flex;flex-wrap:wrap;gap:0 17px}.hd nav a,.se{font-size:16px;font-weight:500;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.hd nav a:hover,.hd nav a[aria-current],.se{text-decoration:underline;text-decoration-thickness:2px}
+.mn{display:none}.mn summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:4px}.mn[open]{flex-basis:100%}.mn div{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding-bottom:10px}.mn div a{min-height:44px;display:flex;align-items:center;text-decoration:none;border-top:1px solid currentColor}
+.bd{color:#fff}.tt{padding:22px clamp(18px,4vw,64px) 26px;display:grid;gap:10px}.tt p{font-size:18px;max-width:54em;text-wrap:pretty}
+.ch{position:relative}.ch svg{display:block;width:100%;height:100%;overflow:visible}.rg{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:pan-y}.ch:focus-within{outline:3px solid #fff;outline-offset:4px}.cu{position:absolute;top:0;bottom:-8px;width:2px;background:#fff;pointer-events:none}.mx{position:absolute;top:-24px;right:0;font-size:14px;pointer-events:none}
+.ax{position:relative;display:flex;justify-content:space-between;font-size:15px;padding-top:12px}.ax>span{white-space:nowrap}.ax>span.tk{position:absolute;transform:translateX(-50%)}
+.sr{display:grid;gap:2px}.sr button{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:44px;font-size:16px;border-bottom:1px solid rgba(255,255,255,.35)}.sr button i{height:5px;background:rgba(255,255,255,.45)}.sr button[aria-pressed=true]{font-weight:600}.sr button[aria-pressed=true] i{height:14px;background:#fff}.sr b{font-weight:600}
+.hb{display:grid}.hb button{display:grid;grid-template-columns:minmax(120px,36%) minmax(0,1fr) 84px;gap:14px;align-items:center;min-height:36px;font-size:16px;line-height:1.2;padding:3px 0}.hb button>span:last-child{text-align:right;font-weight:600}.hb i{display:block;height:20px;background:rgba(255,255,255,.62)}.hb i.th{height:8px;background:rgba(255,255,255,.5)}.hb i.th+i{height:14px}.hb button:hover i,.hb button[aria-pressed=true] i:last-child{background:#fff}.hb button[aria-pressed=true]{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.ln{font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.ft{margin-top:72px;padding:32px clamp(18px,4vw,64px);background:#15181a;color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px 48px;font-size:16px}.ft a{margin-right:18px;white-space:nowrap;display:inline-block;padding:4px 0}
+.sb{padding:56px clamp(18px,4vw,64px) 0;display:grid;gap:20px}
+@media(max-width:820px){.ax .tk:nth-of-type(odd){}.pg .hd nav{display:none}.mn{display:block}.hb button{grid-template-columns:minmax(100px,42%) minmax(0,1fr) 62px;gap:10px;font-size:15px}}
+.hero{padding:20px clamp(18px,4vw,64px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:22px 64px;align-items:end}.ti{display:grid;gap:14px;align-content:end;align-self:stretch}.ti>p{font-size:18px;max-width:34em;text-wrap:pretty}.rd{text-align:right;justify-self:end;max-width:640px;font-variant-numeric:tabular-nums}.rd p{line-height:1.25}.rd .big{font-size:clamp(72px,9.6vw,140px);font-weight:600;letter-spacing:-.045em;line-height:.98;display:block}.rd .wh{font-size:22px;font-weight:600;display:block}
+.hero{position:relative;z-index:2;pointer-events:none}.hero a,.hero button{pointer-events:auto}.b3{height:clamp(300px,36vw,540px);margin-top:-14px}.b3 canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}.b3 canvas:active{cursor:grabbing}.sc{padding:0 clamp(18px,4vw,64px)}.sc input{display:block;width:100%;height:44px;margin:0;accent-color:#fff;cursor:ew-resize}.hn{padding:2px clamp(18px,4vw,64px) 0;display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;font-size:16px}.hn span{margin-right:auto}.rd .wh{min-height:calc(var(--d,1)*1.25em)}.rc{font-size:17px;height:calc(5em + 8px);overflow:hidden;padding-top:8px;max-width:30em;margin-left:auto}.sky{background:#eef2f1}.sky .b3{height:clamp(360px,43vw,650px);margin-top:6px}.sky .hn{padding-bottom:18px}.sky .big{font-size:clamp(56px,7vw,104px)}.in{padding:34px clamp(18px,4vw,64px) 36px;display:grid;gap:12px}.in p{max-width:40em;font-size:20px;line-height:1.45}.wl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pn{color:#fff;padding:26px clamp(18px,4vw,64px) 24px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}.pn:nth-child(odd){padding-right:36px}.pn:nth-child(even){padding-left:36px}.pn:last-child:nth-child(odd){grid-column:1/3;padding-right:clamp(18px,4vw,64px)}.pt{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}.pt a{font:600 32px/1.1 'STIX Two Text',Georgia,serif;text-underline-offset:6px;text-decoration-thickness:2px}.pt>span{font-size:16px}
+.rr{display:flex;justify-content:space-between;gap:20px;align-items:end;min-height:64px}.rr p{line-height:1.2;font-size:16px}.rr b{font-weight:600;font-size:18px;display:block}.rr p:first-child{flex:1 1 0}.rr p:last-child{text-align:right;flex:0 1 auto;max-width:55%}.rr p:last-child b{font-size:38px;letter-spacing:-.03em;line-height:1}.pn .ch{height:180px}.pn .hb button{min-height:30px}.pn .hb i{height:14px}.pn .hb{height:203px;align-content:start;overflow:hidden}
+.bh{display:flex;flex-wrap:wrap;gap:0 20px;border-top:1px solid rgba(255,255,255,.5);padding-top:6px}.bh button{font-size:16px;min-height:40px;border-bottom:2px solid transparent}.bh button:hover{border-color:rgba(255,255,255,.6)}.bh button[aria-pressed=true]{font-weight:600;border-color:#fff}
+.yb{border-top:3px solid;border-bottom:3px solid}.yb .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 130px;gap:4px 32px;align-items:center;padding:8px 0;border-top:1px solid #c5cfcd}.yb .h{border:0;font-weight:600;font-size:15px}.yb .r>span:last-child{text-align:right}.yb a{font:500 20px/1.2 'STIX Two Text',Georgia,serif}.yb small{display:block;font-size:15px;color:#4a5554;line-height:1.3}.yb b{font-size:20px;font-weight:600}.yb .sk{position:relative;display:block}.yb .sk i{position:absolute;top:-8px;bottom:-8px;width:2px;background:#15181a}.yb svg{display:block;width:100%;height:44px}.yc{position:relative;padding:6px 0 0}.yc input{width:100%;accent-color:#15181a;height:44px;margin:0;display:block;cursor:ew-resize}.yv{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}.yv b{font-size:44px;letter-spacing:-.03em;line-height:1;font-weight:600}
+.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(390px,100%),1fr));gap:0 48px}.cr div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #c5cfcd}.cr dd{white-space:nowrap}.di{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:26px 48px}.di p{padding-top:4px}
+@media(max-width:820px){.wl{grid-template-columns:minmax(0,1fr)}.pn:nth-child(n):nth-child(n){padding:22px clamp(18px,4vw,64px) 20px;grid-column:auto}.pn .hb{height:auto}.pn .hb button{padding:5px 0}.bh button{min-height:44px}.yb .h{display:none}.yb .r{grid-template-columns:minmax(0,1fr) auto}.yb .sk{grid-column:1/3;grid-row:2}}@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:16px}.rd{text-align:left;justify-self:start}.sky .b3{height:330px;margin-top:-8px}}
+.md{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:4px;margin:0 calc(-1*clamp(18px,4vw,64px))}.md a{position:relative;display:block;color:#fff;text-decoration:none;background:#15181a}.md img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.md b{font:600 24px/1.2 'STIX Two Text',Georgia,serif;display:block}.md a:hover b{text-decoration:underline}.md div{padding:14px 18px 18px;font-size:16px}
+</style>
+<link rel="stylesheet" href="/nevada-prison-record/site.css?v88">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.ex-3d .n3{position:relative;inset:auto;z-index:auto;width:auto;height:100%;margin:0;display:flex;flex-direction:column;background:var(--glass);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+.ex-3d .n3-stage{aspect-ratio:16/10;flex:1 1 auto}
+.ex-3d .n3-k{font:700 11px/1.2 var(--ui);letter-spacing:.07em}
+.ex-3d .n3-t{font-size:18px}
+.ex-3d .n3-ft{padding:8px 12px 11px}
+.ex-3d .n3-ft p{display:block;flex:1 1 220px;margin:0;font-size:12.5px;line-height:1.4;color:var(--muted)}
+@media (max-width:699px){.ex-3d .n3{width:auto;top:auto}
+.ex-3d .n3-t{font-size:16px}
+.ex-3d .n3-hd{padding:8px 12px 0}
+.ex-3d .n3-ft{padding:8px 12px 10px;font-size:12px}}
+@media (max-width:699px){.n3x-help{white-space:normal;text-align:center}}
+.n3x.side-on .n3x-tour{display:none}
+.n3x.side-on .n3x-help{left:50%}
+@media (min-width:700px){.n3x-side{bottom:auto!important;max-height:calc(100% - 150px);overflow:auto}
+.n3x-tour{bottom:68px!important}
+.n3x .n3x-tour p{max-height:none!important;overflow:visible!important}}
+.n3{position:absolute;z-index:3;right:max(12px,env(safe-area-inset-right,0px));top:var(--n3-top,132px);width:min(46vw,400px);
+  background:rgb(250 247 241 / .9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid var(--card-line);
+  border-top:3px solid var(--accent);border-radius:10px;box-shadow:0 10px 30px rgb(33 38 31 / .16);overflow:hidden;
+  opacity:0;transform:translateY(10px);transition:opacity .6s var(--ease),transform .6s var(--ease),width .35s var(--ease)}
+.n3.ready{opacity:1;transform:none}
+.n3-hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:8px 12px 0}
+.n3-k{font:700 10.5px/1.2 "Public Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brick)}
+.n3-t{font-family:var(--display);font-size:16px;line-height:1.05;text-transform:uppercase;color:var(--accent);margin:2px 0 0}
+.n3-stage{position:relative;aspect-ratio:4/3;cursor:grab;touch-action:none}
+.n3-stage:active{cursor:grabbing}
+.n3-stage canvas{display:block;width:100%;height:100%}
+.n3-lab{position:absolute;left:0;top:0;pointer-events:none;opacity:0;white-space:nowrap;font:700 10.5px/1 var(--ui);color:var(--accent-deep);
+  background:rgb(250 247 241 / .88);border:1px solid var(--card-line);border-radius:4px;padding:3px 5px;transition:opacity .3s}
+.n3-lab b{color:var(--brick);font-weight:700}
+.n3-ft{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;padding:6px 12px 9px;font-size:11.5px;line-height:1.35;color:var(--muted)}
+.cover .n3-ft p{margin:0;flex:1 1 180px;font-size:11.5px;line-height:1.35;color:var(--muted);max-width:none}
+.n3-ft button{border:0;background:none;color:var(--accent);font:700 12px var(--ui);text-decoration:underline;text-underline-offset:2px;cursor:pointer;min-height:32px;padding:0 2px}
+button.n3-lab{cursor:default}
+.n3-ft .n3-open{background:var(--accent);color:#fff;text-decoration:none;border-radius:6px;padding:0 10px}
+.n3v{border:0;padding:0;background:#111;width:min(96vw,1280px);max-width:none;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgb(0 0 0/.5)}
+.n3v::backdrop{background:rgb(10 14 12/.82)}
+.n3v video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:calc(100dvh - 90px);background:#000}
+.n3v.tall{width:min(94vw,calc((100dvh - 110px)*9/16))}
+.n3v.tall video{aspect-ratio:9/16}
+.n3v-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;color:#e9e4da;font:600 13px var(--ui,system-ui,sans-serif)}
+.n3v-bar button{border:1px solid #555;background:#222;color:#fff;border-radius:6px;min-height:34px;padding:0 12px;font:600 13px var(--ui,system-ui,sans-serif);cursor:pointer}
+.n3x{position:fixed;inset:0;z-index:2147483000;background:#c6d8e8;color:#1d2420;font:14px/1.4 var(--ui,system-ui,sans-serif);overscroll-behavior:contain}
+.n3x[hidden]{display:none}
+html.n3x-on,html.n3x-on body{overflow:hidden}
+.n3x-stage{position:absolute;inset:0;touch-action:none;cursor:grab}
+.n3x[data-mode=walk] .n3x-stage{cursor:crosshair}
+.n3x-stage canvas{display:block;width:100%;height:100%}
+.n3x .n3-lab{pointer-events:auto;cursor:pointer;font-size:12px;padding:4px 7px}
+.n3x .n3-lab:hover{border-color:var(--accent,#24405f)}
+.n3x-top{position:absolute;z-index:4;left:0;right:0;top:0;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;
+  padding:max(10px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px));
+  background:linear-gradient(rgb(250 247 241 / .94),rgb(250 247 241 / .82));border-bottom:1px solid rgb(33 38 31 / .14);pointer-events:none}
+.n3x-top>*{pointer-events:auto}
+.n3x-ttl{display:flex;flex-direction:column;margin-right:auto;min-width:0}
+.n3x-ttl b{font-family:var(--display,inherit);text-transform:uppercase;font-size:17px;line-height:1.05;color:var(--accent,#24405f)}
+.n3x-ttl span{font:700 10.5px/1.3 "Public Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--brick,#9a4a2c)}
+.n3x-seg{display:flex;border:1px solid rgb(33 38 31 / .22);border-radius:8px;overflow:hidden;background:#fff}
+.n3x-seg button{border:0;background:none;font:700 13px var(--ui,system-ui);color:#2b332e;padding:0 12px;min-height:38px;cursor:pointer}
+.n3x-seg button{white-space:nowrap}
+.n3x .x-s{display:none}
+.n3x-seg button+button{border-left:1px solid rgb(33 38 31 / .16)}
+.n3x-seg button[aria-pressed=true]{background:var(--accent,#24405f);color:#fff}
+.n3x-close{border:1px solid rgb(33 38 31 / .22);background:#fff;border-radius:8px;width:40px;min-height:38px;font-size:18px;cursor:pointer;color:#2b332e}
+.n3x button:focus-visible{outline:3px solid var(--brick,#9a4a2c);outline-offset:-3px}
+.n3x-help{position:absolute;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom,0px));margin:0;
+  background:rgb(29 36 32 / .78);color:#fff;font-size:12.5px;padding:7px 12px;border-radius:999px;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis}
+.n3x-help[hidden]{display:none}
+.n3x-tour{position:absolute;z-index:3;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 24px));
+  background:rgb(250 247 241 / .96);border:1px solid rgb(33 38 31 / .16);border-top:3px solid var(--accent,#24405f);border-radius:10px;padding:12px 14px;
+  box-shadow:0 10px 30px rgb(33 38 31 / .2)}
+.n3x-n{font:700 10.5px/1.2 "Public Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brick,#9a4a2c)}
+.n3x-tour h3{margin:3px 0 4px;font-family:var(--display,inherit);text-transform:uppercase;font-size:18px;line-height:1.1;color:var(--accent,#24405f)}
+.n3x-tour p{margin:0 0 10px;font-size:13.5px;line-height:1.45}
+.n3x-nav{display:flex;align-items:center;gap:6px}
+.n3x-nav button{border:1px solid rgb(33 38 31 / .22);background:#fff;border-radius:7px;font:700 15px var(--ui,system-ui);min-width:40px;padding:0 10px;min-height:38px;cursor:pointer;color:#2b332e}
+.n3x-nav .x-play{background:var(--accent,#24405f);color:#fff;border-color:transparent;min-width:48px}
+.n3x-nav .x-more{margin-left:auto;font-size:12.5px}
+.n3x-bar{height:3px;background:rgb(33 38 31 / .1);border-radius:2px;margin:0 0 8px;overflow:hidden}
+.n3x-bar i{display:block;height:100%;width:0;background:var(--brick,#9a4a2c)}
+.n3x-tour p{max-height:7.5em;overflow:auto}
+.n3x .n3-lab.on{background:var(--accent,#24405f);color:#fff;border-color:transparent}
+.n3x .n3-lab.on b{color:#f3d9a6}
+.n3x-tip{position:absolute;left:0;top:0;pointer-events:none;z-index:3;background:rgb(29 36 32 / .86);color:#fff;font:700 12px var(--ui,system-ui);padding:5px 8px;border-radius:5px;white-space:nowrap}
+.n3x-tip[hidden]{display:none}
+.n3x-side{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:72px;bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 24px));
+  overflow:auto;background:rgb(250 247 241 / .97);border:1px solid rgb(33 38 31 / .16);border-top:3px solid var(--accent,#24405f);border-radius:10px;
+  box-shadow:0 14px 40px rgb(33 38 31 / .25);padding:14px 16px 16px;animation:n3xin .28s var(--ease,ease-out);z-index:4}
+.n3x-side[hidden]{display:none}
+@keyframes n3xin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.n3x-sx{position:absolute;right:8px;top:8px;border:0;background:none;font-size:17px;width:36px;height:36px;cursor:pointer;color:#2b332e;border-radius:6px}
+.n3x-sk{font:700 10.5px/1.2 "Public Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brick,#9a4a2c);padding-right:40px}
+.n3x-side h2{margin:3px 40px 10px 0;font-family:var(--display,inherit);text-transform:uppercase;font-size:21px;line-height:1.05;color:var(--accent,#24405f)}
+.n3x-fig{margin:0 0 10px}
+.n3x-ph{position:relative;background:#1d2420;border-radius:7px;overflow:hidden;aspect-ratio:4/3}
+.n3x-ph img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.n3x-ph button{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:50%;background:rgb(250 247 241 / .88);font-size:24px;line-height:1;cursor:pointer;color:#1d2420}
+.n3x-ph button[hidden]{display:none}
+.n3x-ph .x-pp{left:8px}
+.n3x-ph .x-pn{right:8px}
+.n3x-pc{position:absolute;right:8px;bottom:8px;background:rgb(29 36 32 / .75);color:#fff;font:700 11px var(--ui,system-ui);padding:3px 7px;border-radius:999px}
+.n3x-pc:empty{display:none}
+.n3x-fig figcaption{margin-top:6px;font-size:12.5px;line-height:1.4}
+.n3x-fig small{display:block;margin-top:3px;font-size:10.5px;line-height:1.35;color:rgb(29 36 32 / .65)}
+.n3x-st{margin:0 0 12px;font-size:13.5px;line-height:1.5}
+.n3x-sa{display:flex;gap:8px;flex-wrap:wrap}
+.n3x-sa button{border:1px solid rgb(33 38 31 / .22);background:#fff;border-radius:7px;font:700 13px var(--ui,system-ui);padding:0 12px;min-height:38px;cursor:pointer;color:#2b332e}
+.n3x-sa button[hidden]{display:none}
+.n3x-sa .x-fly{background:var(--accent,#24405f);color:#fff;border-color:transparent}
+.n3x-lb{position:absolute;inset:0;z-index:5;background:rgb(16 20 18 / .92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.n3x-lb[hidden]{display:none}
+.n3x-lb img{max-width:100%;max-height:calc(100% - 70px);object-fit:contain;border-radius:4px}
+.n3x-lb p{color:#e9e4da;font-size:12.5px;max-width:720px;text-align:center;margin:10px 0 0}
+.n3x-lb button{position:absolute;right:14px;top:14px;width:40px;height:40px;border:0;border-radius:8px;background:rgb(250 247 241 / .9);font-size:18px;cursor:pointer}
+.n3x.side-on .n3x-note{display:none}
+@media (min-width:900px){.n3x.side-on .n3x-help{left:calc(50% - 200px)}}
+.n3x-pad{position:absolute;right:max(14px,env(safe-area-inset-right,0px));bottom:max(56px,calc(env(safe-area-inset-bottom,0px) + 50px));display:flex;flex-direction:column;gap:10px}
+.n3x-pad[hidden]{display:none}
+.n3x-pad button{width:64px;height:64px;border-radius:50%;border:1px solid rgb(33 38 31 / .25);background:rgb(250 247 241 / .9);font-size:22px;color:var(--accent,#24405f);touch-action:none;-webkit-user-select:none;user-select:none}
+.n3x-note{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));margin:0;max-width:300px;
+  font-size:11px;line-height:1.35;color:rgb(29 36 32 / .75);text-align:right}
+.n3x[data-mode=tour] .n3x-note{display:none}
+@media (max-width:699px){.n3x-ttl span{display:none}
+.n3x-ttl b{font-size:14px}
+.n3x-seg button{padding:0 9px;font-size:12.5px}
+.n3x-note{display:none}
+.n3x-help{bottom:calc(max(10px,env(safe-area-inset-bottom,0px)) + 54px);font-size:11.5px}
+.n3x-pad{bottom:calc(max(10px,env(safe-area-inset-bottom,0px)) + 100px)}
+.n3x-tour p{font-size:13px}}
+@media (max-width:560px){.n3x-ttl{display:none}
+.n3x-top{flex-wrap:nowrap}
+.n3x .x-l{display:none}
+.n3x .x-s{display:inline}
+.n3x-top{gap:6px;justify-content:space-between;padding-top:max(8px,env(safe-area-inset-top,0px));padding-bottom:8px}
+.n3x-seg button{padding:0 8px;font-size:12px;min-height:36px}
+.n3x-close{width:36px;min-height:36px;font-size:16px}
+.n3x-tour{padding:9px 11px;left:8px;right:8px;width:auto;bottom:calc(max(8px,env(safe-area-inset-bottom,0px)) + 54px)}
+.n3x-tour h3{font-size:15px}
+.n3x-tour p{font-size:12.5px;line-height:1.4;margin-bottom:8px;max-height:28vh;overflow:auto}
+.n3x-nav button{min-height:36px}}
+@media (max-width:699px){.n3x-side{top:auto;left:8px;right:8px;width:auto;max-height:62%;bottom:calc(max(8px,env(safe-area-inset-bottom,0px)) + 54px);padding:12px 13px 14px;animation-name:n3xup}
+.n3x-ph{aspect-ratio:16/10}
+.n3x-side h2{font-size:18px}
+.n3x.side-on .n3x-tour,.n3x.side-on .n3x-help,.n3x.side-on .n3x-pad{display:none}
+.n3x-nav .x-more{font-size:12px;padding:0 8px}}
+@keyframes n3xup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media (max-width:420px){.n3x-seg button{padding:0 6px;font-size:11.5px}
+.n3x-top{padding-left:8px;padding-right:8px}}
+@media (max-width:699px){.n3{width:min(54vw,260px);top:var(--n3-top,118px)}
+.n3-t{font-size:13px}
+.n3-hd{padding:6px 9px 0}
+.n3-ft{padding:4px 9px 6px;font-size:10.5px}
+.cover .n3-ft p{display:none}}
+@media (prefers-reduced-motion:reduce){.n3{transition:none}}
+.ex-hero .ex-3d .n3{border-top-width:4px}
+.ex-hero .ex-3d .n3-hd{padding:12px 16px 2px}
+.ex-hero .ex-3d .n3-t{font-size:24px}
+.ex-hero .ex-3d .n3-stage{aspect-ratio:2/1;flex:none}
+.ex-hero .ex-3d .n3-ft{padding:10px 16px 14px}
+.ex-hero .ex-3d .n3-ft p{font-size:13.5px}
+.ex-hero .n3-ft .n3-labels{display:none}
+.n3-cta{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:2px;
+  border:0;border-radius:999px;padding:12px 28px 11px;background:var(--accent);color:#fff;cursor:pointer;
+  box-shadow:0 8px 24px rgb(20 30 40 / .35);font:inherit;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.n3-new{position:absolute;inset:0;z-index:2;display:block}
+.n3-new img{display:block;width:100%;height:100%;object-fit:cover}
+.n3x .n3-new{display:none}
+.n3-more{display:none}
+.ex-hero .n3-more{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:3px}
+.n3-more a{position:relative;display:block;height:clamp(150px,13vw,190px);overflow:hidden;color:#fff;text-decoration:none}
+.n3-more img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.n3-more a:hover img{transform:scale(1.03)}
+.n3-more span{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 11px;background:linear-gradient(transparent,rgb(12 20 28 / .82))}
+.n3-more b{display:block;font:700 16px/1.2 var(--ui)}
+.n3-more i{display:block;margin-top:2px;font:600 12.5px/1.3 var(--ui)}
+.n3-more a:focus-visible{outline:3px solid #f3d9a6;outline-offset:-3px}
+@media (max-width:699px){.n3-more a{height:132px}
+.n3-more span{padding:26px 10px 9px}
+.n3-more b{font-size:14px}
+.n3-more i{font-size:11.5px}}
+@media (prefers-reduced-motion:reduce){.n3-more img{transition:none}}
+.n3-cta b{font:700 18px/1.1 var(--ui);letter-spacing:.01em}
+.n3-cta b::before{content:"";display:inline-block;width:0;height:0;margin-right:9px;vertical-align:1px;
+  border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.n3-cta span{font:600 12px/1.2 var(--ui);opacity:.9}
+.n3-cta:hover,.n3-cta:focus-visible{transform:translateX(-50%) translateY(-2px);box-shadow:0 12px 30px rgb(20 30 40 / .42)}
+.n3-cta:focus-visible{outline:3px solid #f3d9a6;outline-offset:3px}
+.n3-hint{position:absolute;right:10px;top:10px;z-index:2;pointer-events:none;font:700 11.5px/1 var(--ui);color:#24313a;
+  background:rgb(250 247 241 / .9);border:1px solid var(--card-line);border-radius:999px;padding:6px 10px}
+.n3:not(.ex-hero .n3) .n3-cta span{display:none}
+@media (max-width:699px){.ex-hero .ex-3d .n3-t{font-size:19px}
+.ex-hero .ex-3d .n3-stage{aspect-ratio:4/3.4}
+.ex-hero .ex-3d .n3-ft p{display:none}
+.n3-cta{bottom:12px;padding:11px 22px 10px}
+.n3-cta b{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.n3-cta{transition:none}}
+.ex-hero .ex-3d .n3-t{font-size:18px}
+.ex-hero .ex-3d .n3-hd{padding:10px 16px 4px}
+.n3-stage{background:linear-gradient(#c9d8e6,#e3e9ec)}
+.ex-hero .ex-3d .n3-stage{aspect-ratio:auto;height:clamp(280px,23vw,330px)}
+.ex-hero .n3-ft{gap:8px 10px}
+.ex-hero .ex-3d .n3-ft p{flex:1 0 100%;order:-1;font-size:13.5px}
+.ex-hero .n3-ft .n3-labels,.ex-hero .n3-ft .n3-watch{min-height:40px;padding:0 14px;border:1px solid var(--accent);border-radius:8px;background:#fff;
+  font:700 14px var(--ui);color:var(--accent);text-decoration:none}
+.ex-hero .n3-ft .n3-labels[aria-pressed=true]{background:var(--accent-soft,#e4ebf2)}
+@media (max-width:699px){.ex-hero .ex-3d .n3-stage{height:auto;aspect-ratio:4/3}
+.ex-hero .ex-3d .n3-t{font-size:17px}
+.ex-hero .ex-3d .n3-ft p{display:block;font-size:12.5px}}
+.n3x-ttl span{font-size:12px}
+@media (min-width:700px){.n3x .n3x-note{bottom:76px}}
+@media (min-width:700px) and (max-width:1239px){.n3x .n3x-help{max-width:calc(100vw - 440px);white-space:normal;text-align:center}}
+@media (max-width:699px){.n3x .n3x-note{bottom:calc(max(8px,env(safe-area-inset-bottom,0px)) + 64px)}
+.n3x .n3-lab{font-size:13px;padding:7px 9px}
+.n3x .n3-lab.k-road{font-size:12px;padding:5px 8px}
+.n3x-seg button{min-height:44px}
+.n3x .x-hist,.n3x .n3x-close{min-width:44px;min-height:44px}}
+.n3park{position:absolute;left:0;top:0;width:min(320px,100%);height:180px;opacity:0;pointer-events:none;overflow:hidden;z-index:-1}.n3park .n3{position:static;opacity:0}
+.n3x button,.n3x .n3-lab,.n3x [class*=n3x-],.n3v,.n3v button{border-radius:0!important}</style>
+<style>.x-deep{display:none!important}</style></head>
+<body data-p="Map" data-live="1">
+
+<script src="/nevada-prison-record/menu.js?v86"></script>
+
+<div class="pg"><header class="hd stk"><a class="mu" href="/nevada-prison-record/charts/"><i aria-hidden="true"></i><span>Menu</span></a><a class="br" href="/nevada-prison-record/">Nevada Prison Record</a><nav aria-label="Main pages"><a href="/nevada-prison-record/where/">Where people are held</a><a href="/nevada-prison-record/explore/" aria-current=page>Maps and films</a><a href="/nevada-prison-record/over-time/">Every year</a><a href="/nevada-prison-record/charts/">All charts</a></nav><a class="se" href="/nevada-prison-record/#search">Search</a><details class="mn" hidden></details></header>
+<section class="rcs" style="padding-top:28px"><h1>Statewide 3D map and film</h1><p style="max-width:46em">Every Nevada prison on one 3D map, with a guided tour, a walk through Nevada State Prison and a timeline. Interpretive models, not to measure. Built from the National Register nomination, state building surveys, public maps and air photos.</p><p class="lk"><a href="/nevada-prison-record/explore/">All maps and films</a></p>
+<div class="mp"><button type="button" id="om"><img src="/nevada-prison-record/nsp3d/nsp-preview.jpg" alt="3D model of Nevada State Prison" width="1600" height="900"><span><b>Open the 3D map</b><small id="ms" role="status" style="font-size:16px">Drag to turn, scroll or pinch to zoom, pick a place to go there.</small></span></button>
+<button type="button" id="of"><img src="/nevada-prison-record/nsp3d/nsp-sunrise-to-night.jpg" alt="Still from the flyover film of the Nevada State Prison model" width="1600" height="900"><span><b>Watch the film</b>The Nevada State Prison model from sunrise to night</span></button></div>
+<div class="mp"><a href="/nevada-prison-record/prison/"><img src="/nevada-prison-record/prison/preview.jpg" alt="3D model of Nevada State Prison" loading="lazy" width="1600" height="900"><span><b>Nevada State Prison</b>Walk the yard and the buildings</span></a><a href="/nevada-prison-record/warm-springs/"><img src="/nevada-prison-record/warm-springs/preview.jpg" alt="3D model of Warm Springs Correctional Center" loading="lazy" width="1600" height="900"><span><b>Warm Springs Correctional Center</b>Carson City, about 1964 to 2023</span></a><a href="/nevada-prison-record/nncc/"><img src="/nevada-prison-record/nncc/preview.jpg" alt="3D model of Northern Nevada Correctional Center" loading="lazy" width="1600" height="900"><span><b>Northern Nevada Correctional Center</b>Carson City, 1964 to today</span></a></div></section>
+<footer class="ft"><div class="ft-1"><p class="ft-l">Nevada Prison Record is an independent personal project by Jarret Orcutt.</p><p>It gathers scattered public records and documents in one place and brings the data together, so people can make informed decisions.</p><p>Is a source wrong, or do you know a better one? <a href="/nevada-prison-record/about/#report">Please tell me</a>.</p></div><nav class="ft-2" aria-label="About this record"><b>This record</b><a href="/nevada-prison-record/about/">How this record is built</a><a href="/nevada-prison-record/about/#sources">All sources</a><a href="/nevada-prison-record/about/#data">Download the data</a><a href="/nevada-prison-record/about/#report">Report an error</a></nav><nav class="ft-2" aria-label="More projects by Jarret Orcutt"><b>More by Jarret Orcutt</b><a href="https://jarretaorcutt.github.io/">Portfolio</a><a href="https://jarretaorcutt.github.io/fair-hire-radar/">Fair Hire Radar</a><a href="https://jarretaorcutt.github.io/cominghome-hudsonlink/">Coming Home reentry guides</a><a href="https://jarretaorcutt.github.io/where-every-bed-goes/">Where Every Bed Goes</a><a href="https://jarretaorcutt.github.io/aicriminaljusticetoday/">AI in Criminal Justice Today</a><a href="https://jarretaorcutt.github.io/frostline608/">Frostline 608</a><a href="https://jarretaorcutt.github.io/hangar-five/">Hangar Five</a></nav><div class="ft-3"><p><b>Disclaimer.</b> This is not an official record. It is not affiliated with, endorsed by or speaking for any government agency, commission, college or employer.</p><p>The site is provided “as is” and “as available”, without warranties of any kind, express or implied, including accuracy, completeness, timeliness or fitness for a particular purpose. Public records can contain errors and go out of date, and so can this site. Check the original source before you rely on, repeat or act on anything here. Nothing here is legal or professional advice.</p><p>An arrest, charge, lawsuit or allegation is not proof of guilt or wrongdoing. The 3D models and films are interpretations, not exact records. Linked sites and documents belong to their owners.</p><p>To the fullest extent permitted by law, Jarret Orcutt disclaims liability for any loss or damage arising from the use of, or reliance on, this site.</p></div></footer></div>
+<div class="n3park" id="n3park" inert><section class="n3" id="nsp3d" data-src="/nevada-prison-record/nsp3d/nsp.glb" aria-label="Nevada State Prison, a 3D model">
+  <div class="n3-hd"><div><div class="n3-k">Where it began · Carson City</div><h2 class="n3-t">Nevada State Prison, 1862–2012</h2></div></div>
+  <div class="n3-stage" data-alt="An interpretive 3D model of the old Nevada State Prison: the sandstone Administration Building and Cell Block A from the 1920s, the Warden's House, Cell Block B (1948), Cell Block C (about 1960), the culinary (1966), guard towers, staff cottages, Fifth Street and the sandstone quarry behind the yard, with the 1980s Hill Units on the hill to the east and Warm Springs Correctional Center (1961) next door. Drag to turn it; Explore opens it full screen with a guided tour, a walk-through and a timeline, and loads the valley around it: Prison Hill, Carson City, Northern Nevada Correctional Center, Stewart Conservation Camp, the prison ranch and the Stewart Indian School."><a class="n3-new" href="/nevada-prison-record/prison/" aria-label="Open the Nevada State Prison in 3D"><img src="/nevada-prison-record/prison/preview.jpg" alt="" width="1600" height="900"><span class="n3-cta"><b>See the prison</b><span>Watch the film, walk the yard, turn day to night</span></span></a></div><nav class="n3-more" aria-label="More prisons in 3D"><a href="/nevada-prison-record/warm-springs/"><img src="/nevada-prison-record/warm-springs/preview.jpg" alt="" width="1600" height="900" loading="lazy"><span><b>Warm Springs</b><i>Carson City, about 1964 to 2023</i></span></a><a href="/nevada-prison-record/nncc/"><img src="/nevada-prison-record/nncc/preview.jpg" alt="" width="1600" height="900" loading="lazy"><span><b>Northern Nevada Correctional Center</b><i>Carson City, 1964 to today</i></span></a></nav>
+  <div class="n3-ft"><p>Interpretive models, not to measure, built from the National Register nomination, state building surveys, public maps and air photos. <a href="/nevada-prison-record/nsp-timeline/">The state prison year by year, 1862 to 2012 →</a></p>
+    <button class="n3-labels" type="button" aria-pressed="false">Labels</button><button class="n3-watch" type="button">Watch the flyover</button><button class="n3-open" type="button">Statewide 3D map</button></div>
+</section></div>
+<script type="module" src="/nevada-prison-record/nsp3d/cover3d.js"></script>
+<script>(()=>{const q=s=>document.querySelector(s),n=q('#nsp3d'),ms=q('#ms');const go=(sel,note)=>{const t0=Date.now();if(note)ms.textContent='Loading the map.';const k=()=>{if(n.hidden){ms.textContent='This browser could not start the 3D map. The film and the pages below still work.';return}if(n.classList.contains('ready')||sel==='.n3-watch'){q('#nsp3d '+sel).click();if(note)ms.textContent='Drag to turn, scroll or pinch to zoom, pick a place to go there.';return}if(Date.now()-t0<90000)setTimeout(k,200);else ms.textContent='The map did not load. Try again on a faster connection.'};k()};
+q('#om').addEventListener('click',()=>go('.n3-open',1));q('#of').addEventListener('click',()=>go('.n3-watch'));const at=()=>{const h=location.hash;if(h==='#film')setTimeout(()=>go('.n3-watch'),300);if(h==='#map')setTimeout(()=>go('.n3-open',1),300);if(h==='#film'||h==='#map')history.replaceState(null,'',location.pathname)};addEventListener('load',at);addEventListener('hashchange',at)})()</script>
+<script src="/nevada-prison-record/map/place.js?v87"></script>
+</body>
+</html>

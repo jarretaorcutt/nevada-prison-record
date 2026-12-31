@@ -1,0 +1,409 @@
+{
+"key": "horizon",
+"name": "Reno to Lake Tahoe",
+"tile": [
+-51910.149686871315,
+37710.252337695696,
+-50310.258685393484,
+56493.77905977734
+],
+"hole": [
+-2800.0,
+3300.0,
+-7400.0,
+700.0
+],
+"labels": [
+{
+"name": "Mount Rose",
+"date": "10,750 ft",
+"p": [
+-22033.3,
+1857.1,
+-13165.8
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 25.7,
+"ele": 3277,
+"osm_ele": "3285"
+},
+{
+"name": "Slide Mountain",
+"date": "9,680 ft",
+"p": [
+-18019.8,
+1544.1,
+-11035.7
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 21.1,
+"ele": 2949,
+"osm_ele": "2936"
+},
+{
+"name": "Freel Peak",
+"date": "10,870 ft",
+"p": [
+-794.6,
+1846.9,
+36478.1
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 36.5,
+"ele": 3312,
+"osm_ele": "3305"
+},
+{
+"name": "Jobs Sister",
+"date": "10,790 ft",
+"p": [
+268.9,
+1829.3,
+35484.8
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 35.5,
+"ele": 3289,
+"osm_ele": "3299"
+},
+{
+"name": "Jobs Peak",
+"date": "10,600 ft",
+"p": [
+2306.9,
+1771.8,
+35222.5
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 35.3,
+"ele": 3231,
+"osm_ele": "3233"
+},
+{
+"name": "Snow Valley Peak",
+"date": "9,210 ft",
+"p": [
+-11478.6,
+1419.8,
+5342.6
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 12.7,
+"ele": 2806,
+"osm_ele": "2803"
+},
+{
+"name": "Genoa Peak",
+"date": "9,120 ft",
+"p": [
+-6828.6,
+1383.0,
+16732.9
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 18.1,
+"ele": 2780,
+"osm_ele": "2788"
+},
+{
+"name": "Mount Tallac",
+"date": "9,690 ft",
+"p": [
+-18748.3,
+1460.1,
+37783.2
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 42.2,
+"ele": 2955,
+"osm_ele": "2967"
+},
+{
+"name": "Peavine Peak",
+"date": "8,250 ft",
+"p": [
+-32966.0,
+967.6,
+-38184.2
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 50.4,
+"ele": 2514,
+"osm_ele": "2504"
+},
+{
+"name": "Mount Davidson",
+"date": "7,820 ft",
+"p": [
+-109.5,
+986.9,
+-17573.6
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 17.6,
+"ele": 2383,
+"osm_ele": "2389"
+},
+{
+"name": "McClellan Peak",
+"date": "7,430 ft",
+"p": [
+-1890.2,
+882.0,
+-10838.2
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 11.0,
+"ele": 2265,
+"osm_ele": "2271"
+},
+{
+"name": "Marlette Peak",
+"date": "8,760 ft",
+"p": [
+-13864.6,
+1282.7,
+2174.0
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 14.0,
+"ele": 2671,
+"osm_ele": "2661"
+},
+{
+"name": "Monument Peak",
+"date": "10,030 ft",
+"p": [
+-3247.8,
+1621.3,
+29657.7
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 29.8,
+"ele": 3056,
+"osm_ele": "3068"
+},
+{
+"name": "Duane Bliss Peak",
+"date": "8,640 ft",
+"p": [
+-8096.9,
+1242.2,
+12748.7
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 15.1,
+"ele": 2633,
+"osm_ele": "2639"
+},
+{
+"name": "Lyon Peak",
+"date": "8,750 ft",
+"p": [
+22430.9,
+1257.5,
+-4990.1
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 23.0,
+"ele": 2668,
+"osm_ele": "2627"
+},
+{
+"name": "Rubicon Peak",
+"date": "9,130 ft",
+"p": [
+-24862.4,
+1303.5,
+30346.1
+],
+"id": null,
+"kind": "horizon",
+"sub": "peak",
+"km": 39.2,
+"ele": 2782,
+"osm_ele": "2798"
+},
+{
+"name": "Reno",
+"date": "",
+"p": [
+-20999.7,
+-131.9,
+-35334.8
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 41.1,
+"ele": 1372,
+"osm_ele": "1373"
+},
+{
+"name": "Sparks",
+"date": "",
+"p": [
+-16662.6,
+-154.6,
+-38087.3
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 41.6,
+"ele": 1352,
+"osm_ele": "1345"
+},
+{
+"name": "Dayton",
+"date": "",
+"p": [
+8678.9,
+-71.8,
+-12448.2
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 15.2,
+"ele": 1334,
+"osm_ele": "1340"
+},
+{
+"name": "Minden",
+"date": "",
+"p": [
+6279.8,
+14.9,
+22259.1
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 23.1,
+"ele": 1441,
+"osm_ele": "1440"
+},
+{
+"name": "Gardnerville",
+"date": "",
+"p": [
+7910.7,
+18.5,
+23022.9
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 24.3,
+"ele": 1449,
+"osm_ele": "1448"
+},
+{
+"name": "South Lake Tahoe",
+"date": "",
+"p": [
+-10079.7,
+441.6,
+31265.1
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 32.8,
+"ele": 1904,
+"osm_ele": "1901"
+},
+{
+"name": "Incline Village",
+"date": "",
+"p": [
+-20945.4,
+549.7,
+-2415.9
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 21.1,
+"ele": 1970,
+"osm_ele": "1952"
+},
+{
+"name": "Virginia City",
+"date": "",
+"p": [
+971.5,
+481.7,
+-18161.8
+],
+"id": null,
+"kind": "horizon",
+"sub": "town",
+"km": 18.2,
+"ele": 1894,
+"osm_ele": null
+},
+{
+"name": "Lake Tahoe",
+"date": "",
+"p": [
+-20698.4,
+460.4,
+16593.6
+],
+"id": null,
+"kind": "horizon",
+"sub": "lake",
+"km": 26.5,
+"ele": 1898,
+"osm_ele": null
+},
+{
+"name": "Washoe Lake",
+"date": "",
+"p": [
+-9367.0,
+131.8,
+-10060.7
+],
+"id": null,
+"kind": "horizon",
+"sub": "lake",
+"km": 13.7,
+"ele": 1535,
+"osm_ele": null
+}
+],
+"credit": "Elevation: USGS 3DEP. Aerial: USDA NAIP. Names: OpenStreetMap contributors (ODbL)."
+}

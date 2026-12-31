@@ -1,0 +1,1512 @@
+{
+ "note": "Placement of the v42 interiors (build_interiors.py). Frames: Blender frame of build_nsp.py; rot in degrees about z; z is the ground floor. walk: [x, y, z, facing x, facing y] in the design frame. Interpretive.",
+ "designs": {
+  "cba": {
+   "glb": "inside_cba.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "floors": [
+    0.0,
+    3.3,
+    6.6,
+    9.899999999999999
+   ],
+   "name": "Cell Block A",
+   "year": 1920,
+   "walk": [
+    0.1,
+    -21.0,
+    0,
+    0.1,
+    -10.0
+   ],
+   "cells": 128,
+   "view": {
+    "cam": [
+     -17,
+     -34,
+     15
+    ],
+    "at": [
+     5,
+     -20,
+     4
+    ]
+   },
+   "note": "128 cells, 32 a floor in two back-to-back rows around a pipe chase (NRHP). The press gave the cells as 6 x 9 ft (2012); 16 a row fit the measured length of the block only at about 5 ft wide. Gallery walks, bar screens, the stair hall and the furniture are estimates; the screens follow a 2009 state photograph."
+  },
+  "cbb": {
+   "glb": "inside_cbb.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "floors": [
+    0.0,
+    3.3,
+    6.6,
+    9.899999999999999
+   ],
+   "name": "Cell Block B",
+   "year": 1948,
+   "walk": [
+    0.1,
+    -48.0,
+    0,
+    0.1,
+    -38.0
+   ],
+   "cells": 128,
+   "view": {
+    "cam": [
+     -17,
+     -62,
+     15
+    ],
+    "at": [
+     5,
+     -50,
+     4
+    ]
+   },
+   "note": "Four floors, 216 men planned (NRHP). The layout is assumed to follow Cell Block A: 16 cells a row gives 128 cells, fewer than two men a cell. Parsons' drawings are not scanned."
+  },
+  "cbc": {
+   "glb": "inside_cbc.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "floors": [
+    0,
+    3.4
+   ],
+   "name": "Cell Block C",
+   "year": 1960,
+   "cells": 60,
+   "walk": [
+    5.0,
+    -95.0,
+    0,
+    5.0,
+    -110.0
+   ],
+   "view": {
+    "cam": [
+     -15,
+     -112,
+     13
+    ],
+    "at": [
+     5,
+     -92,
+     2
+    ]
+   },
+   "windows": {
+    "x": [
+     -2.0,
+     12.0
+    ],
+    "y": [
+     -112.30000000000001,
+     -109.7,
+     -107.10000000000001,
+     -104.50000000000001,
+     -101.9,
+     -99.30000000000001,
+     -96.7,
+     -94.10000000000001,
+     -91.5,
+     -88.9,
+     -86.30000000000001,
+     -83.7,
+     -81.10000000000001,
+     -78.5,
+     -75.9
+    ],
+    "z": [
+     1.6,
+     5.0
+    ]
+   },
+   "note": "Two floors of precast concrete, maximum security and solitary confinement (NRHP). 15 cells a row on both outer walls, one window each, galleries, bridges and the stair are estimates."
+  },
+  "hill": {
+   "glb": "inside_hill.glb",
+   "frames": [
+    [
+     107.5,
+     -58.93,
+     11.19,
+     3.5,
+     "unit6"
+    ],
+    [
+     147.44,
+     -58.66,
+     12.08,
+     3.5,
+     "unit7"
+    ],
+    [
+     187.19,
+     -58.71,
+     12.1,
+     3.5,
+     "unit8"
+    ],
+    [
+     127.53,
+     -92.29,
+     12.12,
+     3.5,
+     "unit9"
+    ],
+    [
+     167.59,
+     -92.14,
+     12.45,
+     3.5,
+     "unit10"
+    ],
+    [
+     207.17,
+     -92.08,
+     12.01,
+     3.5,
+     "unit11"
+    ]
+   ],
+   "floors": [
+    0,
+    3.3
+   ],
+   "name": "Hill Units 6-11",
+   "year": 1981,
+   "cells": 48,
+   "poly": [
+    [
+     -12.5,
+     -12.5
+    ],
+    [
+     -2.7,
+     -12.5
+    ],
+    [
+     -2.7,
+     -7.9
+    ],
+    [
+     2.7,
+     -7.9
+    ],
+    [
+     2.7,
+     -12.5
+    ],
+    [
+     12.5,
+     -12.5
+    ],
+    [
+     12.5,
+     -2.7
+    ],
+    [
+     7.9,
+     -2.7
+    ],
+    [
+     7.9,
+     2.7
+    ],
+    [
+     12.5,
+     2.7
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     2.7,
+     12.5
+    ],
+    [
+     2.7,
+     7.9
+    ],
+    [
+     -2.7,
+     7.9
+    ],
+    [
+     -2.7,
+     12.5
+    ],
+    [
+     -12.5,
+     12.5
+    ],
+    [
+     -12.5,
+     2.7
+    ],
+    [
+     -7.9,
+     2.7
+    ],
+    [
+     -7.9,
+     -2.7
+    ],
+    [
+     -12.5,
+     -2.7
+    ]
+   ],
+   "windows": {
+    "at": [
+     [
+      -11.095,
+      -12.5
+     ],
+     [
+      -8.845,
+      -12.5
+     ],
+     [
+      -6.595000000000001,
+      -12.5
+     ],
+     [
+      -4.345000000000001,
+      -12.5
+     ],
+     [
+      -12.5,
+      -7.545
+     ],
+     [
+      -12.5,
+      -5.295
+     ],
+     [
+      -11.095,
+      12.5
+     ],
+     [
+      -8.845,
+      12.5
+     ],
+     [
+      -6.595000000000001,
+      12.5
+     ],
+     [
+      -4.345000000000001,
+      12.5
+     ],
+     [
+      -12.5,
+      7.545
+     ],
+     [
+      -12.5,
+      5.295
+     ],
+     [
+      11.095,
+      -12.5
+     ],
+     [
+      8.845,
+      -12.5
+     ],
+     [
+      6.595000000000001,
+      -12.5
+     ],
+     [
+      4.345000000000001,
+      -12.5
+     ],
+     [
+      12.5,
+      -7.545
+     ],
+     [
+      12.5,
+      -5.295
+     ],
+     [
+      11.095,
+      12.5
+     ],
+     [
+      8.845,
+      12.5
+     ],
+     [
+      6.595000000000001,
+      12.5
+     ],
+     [
+      4.345000000000001,
+      12.5
+     ],
+     [
+      12.5,
+      7.545
+     ],
+     [
+      12.5,
+      5.295
+     ]
+    ],
+    "z": [
+     1.5,
+     4.8
+    ],
+    "w": 0.42,
+    "h": 1.35
+   },
+   "walk": [
+    5.0,
+    -3.4,
+    0,
+    9.0,
+    -9.0
+   ],
+   "view": {
+    "cam": [
+     -30,
+     -36,
+     26
+    ],
+    "at": [
+     0,
+     0,
+     2
+    ]
+   },
+   "note": "48 cells on two levels, a central control room, one entrance and sally port, a central assembly area and four sets of double security doors (FCA 2009). Four pods of 12 cells around the core is how the traced outline reads; cell sizes, stairs and furniture are estimates."
+  },
+  "unit12": {
+   "glb": "inside_unit12.glb",
+   "frames": [
+    [
+     237.25,
+     -44.69,
+     11.98,
+     0.8,
+     "unit12"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Unit 12",
+   "year": 1982,
+   "cells": 40,
+   "poly": [
+    [
+     -4.75,
+     -18.1
+    ],
+    [
+     3.95,
+     -18.1
+    ],
+    [
+     3.95,
+     -5.9
+    ],
+    [
+     15.55,
+     -5.9
+    ],
+    [
+     15.55,
+     5.5
+    ],
+    [
+     3.95,
+     5.5
+    ],
+    [
+     3.95,
+     8.4
+    ],
+    [
+     14.85,
+     8.4
+    ],
+    [
+     14.85,
+     18.1
+    ],
+    [
+     -15.45,
+     18.1
+    ],
+    [
+     -15.45,
+     8.4
+    ],
+    [
+     -4.75,
+     8.4
+    ],
+    [
+     -4.75,
+     4.4
+    ],
+    [
+     -15.35,
+     4.4
+    ],
+    [
+     -15.35,
+     -5.3
+    ],
+    [
+     -4.75,
+     -5.3
+    ]
+   ],
+   "windows": {
+    "at": [
+     [
+      -14.11,
+      18.1
+     ],
+     [
+      -11.99,
+      18.1
+     ],
+     [
+      -9.87,
+      18.1
+     ],
+     [
+      -7.75,
+      18.1
+     ],
+     [
+      -5.629999999999999,
+      18.1
+     ],
+     [
+      -3.51,
+      18.1
+     ],
+     [
+      -1.3899999999999988,
+      18.1
+     ],
+     [
+      0.7300000000000004,
+      18.1
+     ],
+     [
+      2.8499999999999996,
+      18.1
+     ],
+     [
+      4.970000000000001,
+      18.1
+     ],
+     [
+      7.090000000000002,
+      18.1
+     ],
+     [
+      9.210000000000003,
+      18.1
+     ],
+     [
+      11.33,
+      18.1
+     ],
+     [
+      13.450000000000001,
+      18.1
+     ],
+     [
+      -14.095,
+      8.4
+     ],
+     [
+      -11.945,
+      8.4
+     ],
+     [
+      -9.795,
+      8.4
+     ],
+     [
+      -7.6450000000000005,
+      8.4
+     ],
+     [
+      5.125,
+      8.4
+     ],
+     [
+      7.2749999999999995,
+      8.4
+     ],
+     [
+      9.425,
+      8.4
+     ],
+     [
+      11.575,
+      8.4
+     ],
+     [
+      -13.995000000000001,
+      -5.3
+     ],
+     [
+      -11.845,
+      -5.3
+     ],
+     [
+      -9.695,
+      -5.3
+     ],
+     [
+      -7.545000000000001,
+      -5.3
+     ],
+     [
+      -13.995000000000001,
+      4.4
+     ],
+     [
+      -11.845,
+      4.4
+     ],
+     [
+      -9.695,
+      4.4
+     ],
+     [
+      -7.545000000000001,
+      4.4
+     ],
+     [
+      14.195000000000002,
+      -5.9
+     ],
+     [
+      12.045000000000002,
+      -5.9
+     ],
+     [
+      9.895000000000001,
+      -5.9
+     ],
+     [
+      7.745000000000002,
+      -5.9
+     ],
+     [
+      5.595000000000002,
+      -5.9
+     ],
+     [
+      14.195000000000002,
+      5.5
+     ],
+     [
+      12.045000000000002,
+      5.5
+     ],
+     [
+      9.895000000000001,
+      5.5
+     ],
+     [
+      7.745000000000002,
+      5.5
+     ],
+     [
+      5.595000000000002,
+      5.5
+     ]
+    ],
+    "z": [
+     1.6
+    ],
+    "w": 0.42,
+    "h": 1.35
+   },
+   "walk": [
+    -12.0,
+    13.25,
+    0,
+    14.0,
+    13.25
+   ],
+   "view": {
+    "cam": [
+     -26,
+     -30,
+     22
+    ],
+    "at": [
+     0,
+     0,
+     1
+    ]
+   },
+   "note": "40 cells, showers, a visitors' area, a public restroom, mechanical rooms and a central control room, one level (FCA 2009; its floor area matches one storey). Which wing holds what, and the cell sizes, are estimates."
+  },
+  "unit13": {
+   "glb": "inside_unit13.glb",
+   "frames": [
+    [
+     240.19,
+     -104.99,
+     12.96,
+     -9.09,
+     "unit13"
+    ]
+   ],
+   "floors": [
+    0,
+    3.3
+   ],
+   "name": "Unit 13",
+   "year": 1988,
+   "cells": 64,
+   "poly": [
+    [
+     -8.2,
+     -23.9
+    ],
+    [
+     8.2,
+     -23.9
+    ],
+    [
+     8.2,
+     23.9
+    ],
+    [
+     -8.2,
+     23.9
+    ]
+   ],
+   "windows": {
+    "at": [
+     [
+      -8.2,
+      -3.825
+     ],
+     [
+      -8.2,
+      -6.275
+     ],
+     [
+      -8.2,
+      -8.725
+     ],
+     [
+      -8.2,
+      -11.175
+     ],
+     [
+      -8.2,
+      -13.625
+     ],
+     [
+      -8.2,
+      -16.075000000000003
+     ],
+     [
+      -8.2,
+      -18.525000000000002
+     ],
+     [
+      -8.2,
+      -20.975
+     ],
+     [
+      8.2,
+      -3.825
+     ],
+     [
+      8.2,
+      -6.275
+     ],
+     [
+      8.2,
+      -8.725
+     ],
+     [
+      8.2,
+      -11.175
+     ],
+     [
+      8.2,
+      -13.625
+     ],
+     [
+      8.2,
+      -16.075000000000003
+     ],
+     [
+      8.2,
+      -18.525000000000002
+     ],
+     [
+      8.2,
+      -20.975
+     ],
+     [
+      -8.2,
+      3.825
+     ],
+     [
+      -8.2,
+      6.275
+     ],
+     [
+      -8.2,
+      8.725
+     ],
+     [
+      -8.2,
+      11.175
+     ],
+     [
+      -8.2,
+      13.625
+     ],
+     [
+      -8.2,
+      16.075000000000003
+     ],
+     [
+      -8.2,
+      18.525000000000002
+     ],
+     [
+      -8.2,
+      20.975
+     ],
+     [
+      8.2,
+      3.825
+     ],
+     [
+      8.2,
+      6.275
+     ],
+     [
+      8.2,
+      8.725
+     ],
+     [
+      8.2,
+      11.175
+     ],
+     [
+      8.2,
+      13.625
+     ],
+     [
+      8.2,
+      16.075000000000003
+     ],
+     [
+      8.2,
+      18.525000000000002
+     ],
+     [
+      8.2,
+      20.975
+     ]
+    ],
+    "z": [
+     1.5,
+     4.8
+    ],
+    "w": 0.42,
+    "h": 1.35
+   },
+   "walk": [
+    0,
+    6.0,
+    0,
+    0,
+    16.0
+   ],
+   "view": {
+    "cam": [
+     -28,
+     -22,
+     24
+    ],
+    "at": [
+     0,
+     0,
+     2
+    ]
+   },
+   "note": "Cells, showers and a central control room on two levels, a lockdown unit (FCA 2009; 2009 photo of its two-level dayroom). Two halves of 32 cells either side of the control room is an estimate, as are the cell sizes."
+  },
+  "exec": {
+   "glb": "inside_exec.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "floors": [
+    9.57
+   ],
+   "name": "Execution suite",
+   "year": 1950,
+   "walk": [
+    8.2,
+    8.0,
+    9.57,
+    -1.0,
+    8.0
+   ],
+   "view": {
+    "cam": [
+     -4.0,
+     -15.0,
+     26.57
+    ],
+    "at": [
+     3.5,
+     5.5,
+     9.57
+    ]
+   },
+   "note": "Third storey of the north wing, beside Cell Block A. SOURCED: the 9 x 12 ft steel-and-glass chamber, its submarine door with a wheel, three witness windows opposite the door, one-way mirrors for the executioners and the next of kin, two bare bulbs, the exhaust pipe, the gurney; the 13 x 20 ft viewing room where witnesses stood; two last-night cells; the TV in the corridor, the death-watch guard and the red phone (Nevada Appeal 2003, 2004; Tahoe Daily Tribune 2012); the half-inch steel-plate door and one 40-watt bulb switched from the hallway (Lloyd, 12-17). GUESS: the east end of the floor, every room's place and the furniture."
+  },
+  "hosp": {
+   "glb": "inside_hosp.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "floors": [
+    9.57
+   ],
+   "name": "Hospital Wing",
+   "year": 1950,
+   "walk": [
+    -33.0,
+    6.05,
+    9.57,
+    -10.0,
+    6.05
+   ],
+   "view": {
+    "cam": [
+     -22.0,
+     -16.0,
+     26.57
+    ],
+    "at": [
+     -20.0,
+     6.0,
+     9.57
+    ]
+   },
+   "note": "The 1950 Hospital Wing, the poured-concrete third storey of the north wing (ASM 2015). Over its life: the infirmary, a psych unit in the 1960s-70s, a women's area, a law library (LCB 178-14). No plan survives in what we have read: the rooms are a GUESS after a 1950 small-institution hospital (isolation rooms, one open ward on the street side, nurse station, dispensary, exam and surgery, dental, office)."
+  },
+  "cul": {
+   "glb": "inside_cul.glb",
+   "frames": [
+    [
+     0,
+     0,
+     1.0,
+     0,
+     "cul"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Culinary",
+   "year": 1966,
+   "walk": [
+    -32.0,
+    -70.0,
+    0,
+    -32.0,
+    -86.0
+   ],
+   "view": {
+    "cam": [
+     -62.0,
+     -122.0,
+     26.0
+    ],
+    "at": [
+     -28.0,
+     -88.0,
+     0
+    ]
+   },
+   "note": "SOURCED: no windows; a caged entry and double steel doors beside a guard post with gun ports on the north (ASM 2015); bolted table and seat units and two interior gun posts in the dining room, a dish room, about 5,000 sq ft of kitchen with an epoxy floor, a long floor drain and an Ansul hood; food storage; one restroom (LCB 2014, FCA 2009). GUESS: where each room is, the serving line, the table count (42 here, fewer than the room held), where the gun posts stood, the kitchen equipment."
+  },
+  "lpf": {
+   "glb": "inside_lpf.glb",
+   "frames": [
+    [
+     48.6,
+     -40.4,
+     8.12,
+     1.31,
+     "lpf"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "License Plate Factory",
+   "year": 1959,
+   "walk": [
+    0,
+    19.0,
+    0,
+    0,
+    -20.0
+   ],
+   "view": {
+    "cam": [
+     -24.0,
+     -36.0,
+     26.0
+    ],
+    "at": [
+     0,
+     -2.0,
+     0
+    ]
+   },
+   "note": "SOURCED: all the equipment and materials for making plates, small offices and restrooms, a screening room with exhaust fans, a loading dock on the east (FCA 2009); a 1960s photo of a long overhead conveyor of plates on hangers under a sheet-metal drying hood, workbenches and coil stock (LCB 2014 p.41); plates stamped and painted by trusted inmates with dies and stamps (LCB). GUESS: the order of the line (coil, presses, screening, drying, packing from north to south), the number of presses, the room sizes. The east dock and the chemical store (FCA) are not drawn yet."
+  },
+  "boil": {
+   "glb": "inside_boil.glb",
+   "frames": [
+    [
+     0,
+     0,
+     5.4,
+     0,
+     "boil"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Boiler Plant",
+   "year": 1958,
+   "walk": [
+    38.8,
+    -105.5,
+    0,
+    30.0,
+    -105.5
+   ],
+   "view": {
+    "cam": [
+     12.0,
+     -130.0,
+     20.0
+    ],
+    "at": [
+     34.4,
+     -101.0,
+     0
+    ]
+   },
+   "note": "SOURCED: three steam boilers that heated the housing units, a deaerator tank, chemical water treatment, an air handler, and a few small sleeping rooms and a restroom for the inmate boiler technicians (FCA 2009; LCB 2014); three double doors on the east (ASM 2015). GUESS: the boilers in the low south section (ASM is unclear, FCA says one level), their type and size, where the rooms are."
+  },
+  "gym": {
+   "glb": "inside_gym.glb",
+   "frames": [
+    [
+     0,
+     0,
+     6.22,
+     0,
+     "gym"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Gymnasium and Book Bindery",
+   "year": 1976,
+   "walk": [
+    20.0,
+    -144.0,
+    0,
+    40.0,
+    -149.6
+   ],
+   "view": {
+    "cam": [
+     5.0,
+     -178.0,
+     30.0
+    ],
+    "at": [
+     33.0,
+     -138.0,
+     0
+    ]
+   },
+   "note": "SOURCED: the gym's painted court and two hoops, plywood wainscot to about 13 ft, red steel frames, a white rebound wall, unit heaters, high-bay lights (FCA photo p.103); basketball, table tennis and weights, showers and restrooms, a couple of offices (FCA; LCB); the bindery's mezzanine for storage and printing on a metal stair and its big freight door (FCA; LCB). GUESS: the bindery's machines, the layout of the gym's east end. FCA counts more floor in the gym and less in the bindery than these outlines."
+  },
+  "store": {
+   "glb": "inside_store.glb",
+   "frames": [
+    [
+     6.1,
+     46.6,
+     -2.02,
+     4.16,
+     "store"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Storage and Maintenance Building",
+   "year": 1952,
+   "walk": [
+    -3.0,
+    -3.0,
+    0,
+    -3.0,
+    8.0
+   ],
+   "view": {
+    "cam": [
+     -20.0,
+     -24.0,
+     18.0
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "SOURCED: small offices, storage, a welding area and restrooms in about three separate spaces; four doors on the west and garage bays on the east (FCA 2009; ASM 2015). GUESS: stone cross walls between the three spaces and what is in each."
+  },
+  "maint": {
+   "glb": "inside_maint.glb",
+   "frames": [
+    [
+     45.2,
+     55.6,
+     -1.67,
+     18.6,
+     "maint"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Maintenance Shop",
+   "year": 2004,
+   "walk": [
+    -13.0,
+    0,
+    0,
+    13.0,
+    0
+   ],
+   "view": {
+    "cam": [
+     -6.0,
+     -30.0,
+     24.0
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "SOURCED: three bays, a carpenter shop, a plumbing and HVAC shop and an auto shop, with a mezzanine of staff offices in the plumbing and HVAC bay, a restroom and sprinklers (FCA 2009). GUESS: the bays' order and the equipment."
+  },
+  "armory": {
+   "glb": "inside_armory.glb",
+   "frames": [
+    [
+     -135.2,
+     -30.6,
+     -3.32,
+     0.0,
+     "armory"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Armory",
+   "year": 1950,
+   "walk": [
+    -7.0,
+    0,
+    0,
+    3.0,
+    0
+   ],
+   "view": {
+    "cam": [
+     2.0,
+     -9.0,
+     19.0
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "SOURCED: built by prisoners in 1950 as a warehouse and armory store; inside, exposed wood framing with the masonry armory enclosure inside it (FCA 2009; ASM 2015). By 2009 the working armory had moved to Warm Springs. GUESS: the vault's size and fittings."
+  },
+  "court": {
+   "glb": "inside_court.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0,
+     "court"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Sally Port (courthouse)",
+   "year": 1966,
+   "walk": [
+    -85.9,
+    -36.6,
+    0.1,
+    -85.9,
+    -50.0
+   ],
+   "view": {
+    "cam": [
+     -104.0,
+     -66.0,
+     18.0
+    ],
+    "at": [
+     -85.0,
+     -45.0,
+     0
+    ]
+   },
+   "note": "SOURCED: built in 1928 hollow and roofless, a walled vehicle gate with arches to the street and to the yard; in 1966 the arches were filled, a roof put on and the inside finished (ASM 2015); later a courtroom with wood-framed walls, carpet, a T-bar ceiling and videoconferencing, a ramp door for the public on the north and an inmates' door from the yard (LCB 2014; FCA 2009). GUESS: the layout. This shows the courtroom; before 1966 it was an open court between two gates."
+  },
+  "admin": {
+   "glb": "inside_admin.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0,
+     "admin"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Administration Building, ground floor",
+   "year": 1927,
+   "walk": [
+    -80.8,
+    -2.4,
+    -0.25,
+    -70.0,
+    -2.4
+   ],
+   "view": {
+    "cam": [
+     -112.0,
+     -52.0,
+     32.0
+    ],
+    "at": [
+     -64.0,
+     -4.0,
+     0
+    ]
+   },
+   "note": "SOURCED: on the west wing's lower floor a large visiting room with murals painted by inmates and rooms for attorney visits (in the 1960s-70s the weight room), staff offices, the central control room and a file room; the north wing's first floor large open shops; the mattress factory, laundry and canteen in the complex (LCB 2014; FCA 2009); the first licence plate shop on half the ground floor of the 1931-32 south wing (ASM 2015); a muster room by the commissary (Lloyd, 12-17). GUESS: where every room is, including the warden's office. The second floor (the old education rooms, shortline dorms and the old culinary) is left off so the ground floor shows."
+  },
+  "one": {
+   "glb": "inside_one.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0,
+     "one"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "One Tower cab",
+   "year": 1963,
+   "walk": [
+    -119.6,
+    21.0,
+    0.8599999999999999,
+    -119.6,
+    18.0
+   ],
+   "view": {
+    "cam": [
+     -129.6,
+     9.0,
+     9.86
+    ],
+    "at": [
+     -119.6,
+     21.0,
+     0.8599999999999999
+    ]
+   },
+   "note": "SOURCED: the main gate tower; visitor check-in and the entry on the ground floor, the guard tower above with its own restroom, beside a vehicle gate (FCA 2009); two glass doors, east and west (ASM 2015). GUESS: the cab's fittings."
+  },
+  "two": {
+   "glb": "inside_two.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0,
+     "two"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Two Tower cab",
+   "year": 1962,
+   "walk": [
+    29.6,
+    16.6,
+    10.87,
+    29.6,
+    13.600000000000001
+   ],
+   "view": {
+    "cam": [
+     21.6,
+     6.600000000000001,
+     17.869999999999997
+    ],
+    "at": [
+     29.6,
+     16.6,
+     10.87
+    ]
+   },
+   "note": "SOURCED: a guard room reached by a tall winding stair and ladder, a restroom, baseboard heat and a split air conditioner (LCB 2014; FCA 2009). GUESS: the fittings. ASM gives it about 50 ft and doors on the north and west; the model is lower, with the door on the south."
+  },
+  "three": {
+   "glb": "inside_three.glb",
+   "frames": [
+    [
+     0,
+     0,
+     0,
+     0,
+     "three"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Three Tower cab",
+   "year": 1966,
+   "walk": [
+    -20.5,
+    -172.5,
+    16.05,
+    -20.5,
+    -169.5
+   ],
+   "view": {
+    "cam": [
+     -29.5,
+     -182.5,
+     24.05
+    ],
+    "at": [
+     -20.5,
+     -172.5,
+     16.05
+    ]
+   },
+   "note": "SOURCED: an octagonal room of about 256 sq ft on one pipe column, windows all round, a restroom and a small split air conditioner, entered from a platform on the south up a spiral stair outside the fence (ASM 2015; FCA 2009); it swayed so much in the wind that guards ran back and forth to slosh the water out of the toilet (LCB 2014). GUESS: the fittings."
+  },
+  "cavea": {
+   "glb": "inside_cavea.glb",
+   "frames": [
+    [
+     -57.37,
+     -111.16,
+     0.92,
+     103.73,
+     "cavea"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Cave A (quarry)",
+   "year": 1870,
+   "walk": [
+    0,
+    -4.25,
+    0,
+    0,
+    2.75
+   ],
+   "view": {
+    "cam": [
+     -3.0,
+     -9.75,
+     15.0
+    ],
+    "at": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "note": "SOURCED: caves cut into the quarry wall, used for solitary confinement in the prison's early days; in the 1940s for the Sagebrush newspaper office, a carpenter's shop and offices; iron barred or strapwork gates; one lintel inscribed for Warden Denver S. Dickerson (ASM 2015). Two caves in one wall (NRHP photo 23). Two, maybe the shell of a third, behind the culinary and the handball court, the old hole and later storage, \"they don't go back too far\" (Lloyd, 12-17). GUESS: where each one is, its size and fittings. The places are kept in ref/caves.json so they are easy to move."
+  },
+  "caveb": {
+   "glb": "inside_caveb.glb",
+   "frames": [
+    [
+     -55.68,
+     -120.04,
+     1.59,
+     103.92,
+     "caveb"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Cave B (quarry)",
+   "year": 1870,
+   "walk": [
+    0,
+    -3.75,
+    0,
+    0,
+    2.25
+   ],
+   "view": {
+    "cam": [
+     -3.0,
+     -9.25,
+     15.0
+    ],
+    "at": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "note": "SOURCED: caves cut into the quarry wall, used for solitary confinement in the prison's early days; in the 1940s for the Sagebrush newspaper office, a carpenter's shop and offices; iron barred or strapwork gates; one lintel inscribed for Warden Denver S. Dickerson (ASM 2015). Two caves in one wall (NRHP photo 23). Two, maybe the shell of a third, behind the culinary and the handball court, the old hole and later storage, \"they don't go back too far\" (Lloyd, 12-17). GUESS: where each one is, its size and fittings. The places are kept in ref/caves.json so they are easy to move."
+  },
+  "cavec": {
+   "glb": "inside_cavec.glb",
+   "frames": [
+    [
+     -50.04,
+     -129.64,
+     2.26,
+     135.0,
+     "cavec"
+    ]
+   ],
+   "floors": [
+    0
+   ],
+   "name": "Cave C (quarry)",
+   "year": 1870,
+   "walk": [
+    0,
+    -2.4,
+    0,
+    0,
+    0.9
+   ],
+   "view": {
+    "cam": [
+     -3.0,
+     -7.9,
+     15.0
+    ],
+    "at": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "note": "SOURCED: caves cut into the quarry wall, used for solitary confinement in the prison's early days; in the 1940s for the Sagebrush newspaper office, a carpenter's shop and offices; iron barred or strapwork gates; one lintel inscribed for Warden Denver S. Dickerson (ASM 2015). Two caves in one wall (NRHP photo 23). Two, maybe the shell of a third, behind the culinary and the handball court, the old hole and later storage, \"they don't go back too far\" (Lloyd, 12-17). GUESS: where each one is, its size and fittings. The places are kept in ref/caves.json so they are easy to move."
+  }
+ },
+ "sources": [
+  "NRHP nomination 15000320 (2015), Section 7: Cell Blocks A, B, C",
+  "State Public Works Board, Facility Condition Analysis 9989, Nevada State Prison (survey Feb. 2009): building text and photos",
+  "Las Vegas Review-Journal, 2012: cells 6 x 9 ft, two men a cell"
+ ]
+}

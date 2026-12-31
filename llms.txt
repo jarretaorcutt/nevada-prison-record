@@ -1,0 +1,45 @@
+# Nevada Prison Record
+
+> Nevada's prison record from 1925 to 2026: who is inside, the money and staff, parole, the laws and the board that runs it. Every figure links to its source.
+
+An independent personal project by Jarret Orcutt. Not affiliated with or endorsed by any agency. Every figure links to a public source: NDOC, the Nevada Legislature, the Parole Board, the Board of Prison Commissioners, the Department of Sentencing Policy and federal statistics (BJS). Updated 2026-12-11.
+
+## Key figures
+
+- People: 10,916 in NDOC custody, Dec 31, 2025
+- Money: $495M approved budget, FY2026
+- Cost: $38,777 actual cost per person, FY2024
+- Staff: 13.9% of approved positions vacant, FY2025
+- Prisons: 12 prisons, camps and centers open today
+- Laws: 205 prison bills, 2003 to 2025
+- Statutes: 4,075 sections of Nevada law, searchable
+- Board: 31 Board of Prison Commissioners meetings
+- History: 1862 Nevada State Prison opens; the record starts here
+- Deaths: 7.0 deaths per 1,000 in 2025
+- Settlements: $17.0M approved by the Board of Examiners since 2014
+- People in Nevada's prisons, 1925 to 2025: From 203 in 1925 to a peak of 14,153 at the end of 2016, then 10,916 at the end of 2025.
+- Admissions and releases each month since 2017: Releases outran admissions every year from 2017 to 2021; since 2022 they run about even.
+- NDOC approved budget, FY2025 dollars: A real peak near $501M in FY2009, a low near $376M in FY2015, $392M in FY2025.
+- Deaths per 1,000 people in custody, 2007 to 2025: About 3 per 1,000 every year through 2019. It jumped to 7.2 in 2020 and has not come back down.
+
+## Topics (plain-text pages)
+
+- [Nevada's prisons from the public record, 1925 to 2026](https://jarretaorcutt.github.io/nevada-prison-record/overview/): Nevada's prison record from 1925 to 2026: who is inside, the money and staff, parole, the laws and the board that runs it. Every figure links to its source.
+- [Who is in Nevada's prisons: population, sex, race, offense and county](https://jarretaorcutt.github.io/nevada-prison-record/people/): Men and women, race, how people arrive and how they leave, what they were convicted of and where they came from.
+- [Nevada's prisons: capacity, crowding, staffing and when each opened](https://jarretaorcutt.github.io/nevada-prison-record/prisons/): Every place Nevada holds people: how full it is, who works there, what happens inside, and when it was built.
+- [Deaths in Nevada prison custody: what the public record shows](https://jarretaorcutt.github.io/nevada-prison-record/deaths-in-custody/): What NDOC's own numbers show, how Nevada compares, and what the public record leaves out.
+- [Nevada prison budget, cost per person and settlements](https://jarretaorcutt.github.io/nevada-prison-record/money/): What the state budgets for prisons, what it pays when people die or are hurt, and what it plans to build.
+- [Nevada parole: grant rates, denials, revocations and returns to prison](https://jarretaorcutt.github.io/nevada-prison-record/parole/): Who the Parole Board lets go, who it sends back, and how many come back to prison: every monthly action report since 2009, counted.
+- [Nevada prison staffing: positions, vacancies and overtime](https://jarretaorcutt.github.io/nevada-prison-record/staff/): How many officers and staff the prisons are funded for, how many seats sit empty, and what that does to a shift.
+- [College and education in Nevada's prisons](https://jarretaorcutt.github.io/nevada-prison-record/education/): College in Nevada's prisons: who teaches where, what the law says, and how far back it goes.
+- [Nevada prison bills since 2003 and the statutes in force](https://jarretaorcutt.github.io/nevada-prison-record/laws/): Every prison bill since 2003, and the statutes now in force.
+- [Nevada Board of Prison Commissioners: meetings, public comment and open items](https://jarretaorcutt.github.io/nevada-prison-record/board-of-prison-commissioners/): The Governor, the Attorney General and the Secretary of State run Nevada's prisons. What they promised, what came back, and who showed up.
+- [4,093 NDOC and Parole Board documents, including ones gone from the web](https://jarretaorcutt.github.io/nevada-prison-record/documents/): The papers behind the numbers: statistics, rules, minutes, budgets and reports the state published, including thousands no longer on its websites.
+- [History of Nevada's prisons since 1862](https://jarretaorcutt.github.io/nevada-prison-record/history/): From the territorial prison in Carson City to today: the counts that survive, the buildings, and where the older records are kept.
+
+## Interactive record
+
+- [Nevada Prison Record](https://jarretaorcutt.github.io/nevada-prison-record/): charts, maps, a 3D model of the old Nevada State Prison, and search across 4,075 statute sections and 4,093 documents.
+- [Where people are held](https://jarretaorcutt.github.io/nevada-prison-record/where/): the count at each Nevada prison, on a map.
+- [Maps and films](https://jarretaorcutt.github.io/nevada-prison-record/explore/): a 3D map of every prison, with a direct link to each place.
+- [All charts](https://jarretaorcutt.github.io/nevada-prison-record/charts/): 62 charts and 36 sets of records, each on its own page.

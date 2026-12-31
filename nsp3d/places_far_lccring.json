@@ -1,0 +1,233 @@
+{
+"key": "lccring",
+"name": "The mountains around Lovelock",
+"off": [
+62637.38,
+148887.39
+],
+"tile": [
+4632.78515625,
+121543.5625,
+91017.21875,
+206826.984375
+],
+"hole": [
+58337.37518903678,
+66937.37518903677,
+143287.39461874164,
+154487.39461874164
+],
+"labels": [
+{
+"name": "Star Peak",
+"date": "9,800 ft",
+"p": [
+70361.6,
+1491.4,
+-190306.3
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 42.1,
+"ele": 2986,
+"osm_ele": "2993"
+},
+{
+"name": "Indian Peak",
+"date": "8,910 ft",
+"p": [
+75702.9,
+1287.3,
+-174075.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 28.4,
+"ele": 2717,
+"osm_ele": "2703"
+},
+{
+"name": "Buffalo Mountain",
+"date": "8,190 ft",
+"p": [
+85987.9,
+1074.7,
+-160699.3
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 26.2,
+"ele": 2496,
+"osm_ele": "2464"
+},
+{
+"name": "Seven Troughs Benchmark",
+"date": "7,780 ft",
+"p": [
+18239.0,
+835.6,
+-169155.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 48.8,
+"ele": 2371,
+"osm_ele": "2377"
+},
+{
+"name": "Cornish Peak",
+"date": "7,450 ft",
+"p": [
+104388.9,
+776.3,
+-143366.8
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 42.1,
+"ele": 2271,
+"osm_ele": "2264"
+},
+{
+"name": "Yahi Knob",
+"date": "7,350 ft",
+"p": [
+70587.1,
+698.2,
+-198030.4
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 49.8,
+"ele": 2240,
+"osm_ele": "2220"
+},
+{
+"name": "Trinity Peak",
+"date": "7,190 ft",
+"p": [
+35810.2,
+765.5,
+-141958.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 27.7,
+"ele": 2192,
+"osm_ele": "2121"
+},
+{
+"name": "Kbsk Mountain",
+"date": "7,090 ft",
+"p": [
+21661.6,
+617.0,
+-178072.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 50.3,
+"ele": 2162,
+"osm_ele": "2172"
+},
+{
+"name": "Sunflower Hill",
+"date": "6,960 ft",
+"p": [
+80908.8,
+705.5,
+-165788.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 24.9,
+"ele": 2122,
+"osm_ele": "2117"
+},
+{
+"name": "Toulon Peak",
+"date": "6,960 ft",
+"p": [
+41316.1,
+689.1,
+-129248.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 29.0,
+"ele": 2121,
+"osm_ele": "2124"
+},
+{
+"name": "Logan Peak",
+"date": "6,930 ft",
+"p": [
+108345.1,
+595.7,
+-148905.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 45.7,
+"ele": 2111,
+"osm_ele": "2112"
+},
+{
+"name": "Ragged Top Mountain",
+"date": "6,250 ft",
+"p": [
+41116.8,
+449.1,
+-121579.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 34.8,
+"ele": 1906,
+"osm_ele": "1925"
+},
+{
+"name": "Signal Peak",
+"date": "6,230 ft",
+"p": [
+22609.3,
+400.7,
+-164226.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 42.9,
+"ele": 1899,
+"osm_ele": "1895"
+},
+{
+"name": "Black Knob",
+"date": "5,830 ft",
+"p": [
+77738.4,
+378.0,
+-159631.4
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 18.5,
+"ele": 1776,
+"osm_ele": "1774"
+}
+],
+"credit": "Elevation: USGS 3DEP. Aerial: USDA NAIP. Names: OpenStreetMap contributors (ODbL)."
+}

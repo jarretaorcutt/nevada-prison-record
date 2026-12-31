@@ -1,0 +1,257 @@
+{
+"key": "elyring",
+"name": "The land around Ely",
+"off": [
+377996.13,
+174867.85
+],
+"tile": [
+332496.13,
+448496.13,
+108367.85,
+220367.85
+],
+"labels": [
+{
+"name": "Wheeler Peak",
+"date": "13,060 ft",
+"p": [
+443015.7,
+2579.7,
+-153962.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 68.3,
+"ele": 3979,
+"osm_ele": "3982"
+},
+{
+"name": "Mount Moriah",
+"date": "12,060 ft",
+"p": [
+440554.6,
+2287.0,
+-187290.5
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 63.8,
+"ele": 3676,
+"osm_ele": "3577"
+},
+{
+"name": "North Schell Peak",
+"date": "11,880 ft",
+"p": [
+402645.1,
+2229.4,
+-189042.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 28.4,
+"ele": 3622,
+"osm_ele": "3614"
+},
+{
+"name": "South Schell Peak",
+"date": "11,770 ft",
+"p": [
+405746.9,
+2201.4,
+-181052.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 28.4,
+"ele": 3587,
+"osm_ele": "3574"
+},
+{
+"name": "Mount Washington",
+"date": "11,670 ft",
+"p": [
+446283.0,
+2168.0,
+-146800.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 73.8,
+"ele": 3557,
+"osm_ele": "3539"
+},
+{
+"name": "Currant Mountain",
+"date": "11,500 ft",
+"p": [
+356837.0,
+2115.3,
+-110904.5
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 67.4,
+"ele": 3506,
+"osm_ele": "3492"
+},
+{
+"name": "Mount Grafton",
+"date": "10,990 ft",
+"p": [
+420527.0,
+1969.3,
+-110053.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 77.5,
+"ele": 3351,
+"osm_ele": "3343"
+},
+{
+"name": "Cleve Creek Baldy",
+"date": "10,940 ft",
+"p": [
+405265.0,
+1954.3,
+-171614.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 27.5,
+"ele": 3334,
+"osm_ele": "3324"
+},
+{
+"name": "Ward Mountain",
+"date": "10,940 ft",
+"p": [
+389543.7,
+1943.9,
+-146517.0
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 30.6,
+"ele": 3333,
+"osm_ele": "3322"
+},
+{
+"name": "Black Mountain",
+"date": "10,870 ft",
+"p": [
+411562.9,
+1931.8,
+-176254.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 33.6,
+"ele": 3313,
+"osm_ele": "3302"
+},
+{
+"name": "Cave Mountain",
+"date": "10,750 ft",
+"p": [
+411695.0,
+1892.2,
+-162520.7
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 35.9,
+"ele": 3275,
+"osm_ele": "3275"
+},
+{
+"name": "Mount Hamilton",
+"date": "10,750 ft",
+"p": [
+334285.3,
+1886.8,
+-140454.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 55.6,
+"ele": 3276,
+"osm_ele": "3261"
+},
+{
+"name": "Windy Peak",
+"date": "10,150 ft",
+"p": [
+435629.5,
+1708.0,
+-160063.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 59.5,
+"ele": 3094,
+"osm_ele": "3060"
+},
+{
+"name": "Telegraph Hill",
+"date": "10,150 ft",
+"p": [
+367216.9,
+1705.2,
+-214405.5
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 41.0,
+"ele": 3095,
+"osm_ele": "3078"
+},
+{
+"name": "O'Neal Peak",
+"date": "10,100 ft",
+"p": [
+426385.2,
+1694.4,
+-202256.3
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 55.6,
+"ele": 3080,
+"osm_ele": "3075"
+},
+{
+"name": "Blackrock",
+"date": "10,060 ft",
+"p": [
+352293.4,
+1672.3,
+-118690.6
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 61.8,
+"ele": 3065,
+"osm_ele": "3048"
+}
+],
+"credit": "Elevation: USGS 3DEP. Aerial: USDA NAIP. Names: OpenStreetMap contributors (ODbL)."
+}

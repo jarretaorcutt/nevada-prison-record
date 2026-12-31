@@ -1,0 +1,71 @@
+{
+"key": "vegas",
+"name": "Las Vegas valley",
+"off": [
+491944.37,
+-163320.31
+],
+"tile": [
+477944.3678454626,
+505944.3678454626,
+-179820.31255758484,
+-146820.31255758484
+],
+"labels": [
+{
+"name": "The Strip",
+"date": "",
+"p": [
+491020.9,
+-712.9,
+169688.6
+],
+"id": null,
+"kind": "land"
+},
+{
+"name": "Downtown Las Vegas",
+"date": "",
+"p": [
+491325.9,
+-763.9,
+162979.5
+],
+"id": null,
+"kind": "land"
+},
+{
+"name": "North Las Vegas",
+"date": "",
+"p": [
+491861.5,
+-810.2,
+159305.6
+],
+"id": null,
+"kind": "land"
+},
+{
+"name": "Nellis Air Force Base",
+"date": "",
+"p": [
+497363.8,
+-813.5,
+152733.2
+],
+"id": null,
+"kind": "land"
+},
+{
+"name": "Harry Reid International Airport",
+"date": "",
+"p": [
+493754.1,
+-733.8,
+172268.5
+],
+"id": null,
+"kind": "land"
+}
+]
+}

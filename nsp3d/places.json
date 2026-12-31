@@ -1,0 +1,353 @@
+[
+ {
+  "name": "Cell Block A",
+  "date": "1920-25",
+  "p": [
+   5,
+   16.5,
+   17
+  ]
+ },
+ {
+  "name": "Cell Block B",
+  "date": "1948",
+  "p": [
+   5,
+   15.5,
+   51
+  ]
+ },
+ {
+  "name": "Cell Block C",
+  "date": "c.1960",
+  "p": [
+   5,
+   10,
+   92
+  ]
+ },
+ {
+  "name": "Administration Building",
+  "date": "1920s",
+  "p": [
+   -50,
+   13,
+   -6
+  ]
+ },
+ {
+  "name": "Hospital Wing",
+  "date": "1950",
+  "p": [
+   -20,
+   16,
+   -6
+  ]
+ },
+ {
+  "name": "Execution chamber",
+  "date": "1950",
+  "p": [
+   4,
+   14.6,
+   -5
+  ]
+ },
+ {
+  "name": "First gas chamber (site estimated)",
+  "date": "1924",
+  "p": [
+   -60.4,
+   3.8,
+   57.8
+  ]
+ },
+ {
+  "name": "Execution building (site estimated)",
+  "date": "1929",
+  "p": [
+   8.8,
+   4.8,
+   53.2
+  ]
+ },
+ {
+  "name": "Quarry caves",
+  "date": "",
+  "p": [
+   -52,
+   4.0,
+   116
+  ]
+ },
+ {
+  "name": "Six Post",
+  "date": "",
+  "p": [
+   70,
+   15.489999999999998,
+   128
+  ]
+ },
+ {
+  "name": "Athletic field",
+  "date": "",
+  "p": [
+   130,
+   13.035308769631579,
+   172
+  ]
+ },
+ {
+  "name": "Handball court",
+  "date": "",
+  "p": [
+   -30,
+   4.92,
+   141
+  ]
+ },
+ {
+  "name": "Amphitheater",
+  "date": "2004",
+  "p": [
+   92,
+   16.07,
+   146
+  ]
+ },
+ {
+  "name": "Prison cemetery",
+  "date": "1875-81",
+  "p": [
+   10,
+   11.211858295680118,
+   286
+  ]
+ },
+ {
+  "name": "Sally Port",
+  "date": "1928",
+  "p": [
+   -84.7,
+   7,
+   44.2
+  ]
+ },
+ {
+  "name": "The yard",
+  "date": "",
+  "p": [
+   -37,
+   3,
+   32
+  ]
+ },
+ {
+  "name": "Culinary",
+  "date": "1966",
+  "p": [
+   -32,
+   9,
+   85
+  ]
+ },
+ {
+  "name": "License Plate Factory",
+  "date": "c.1962",
+  "p": [
+   48.6,
+   17.25,
+   40
+  ]
+ },
+ {
+  "name": "Boiler Plant",
+  "date": "1958",
+  "p": [
+   34.4,
+   14.809999999999999,
+   100.8
+  ]
+ },
+ {
+  "name": "Gymnasium and Book Bindery",
+  "date": "1976",
+  "p": [
+   34,
+   17.12,
+   144
+  ]
+ },
+ {
+  "name": "Warden's House",
+  "date": "1920s",
+  "p": [
+   -14.5,
+   10,
+   -41
+  ]
+ },
+ {
+  "name": "Quarry",
+  "date": "1864",
+  "p": [
+   -56,
+   9,
+   112
+  ]
+ },
+ {
+  "name": "Two Tower",
+  "date": "1962",
+  "p": [
+   29.6,
+   16.168,
+   -16.6
+  ]
+ },
+ {
+  "name": "One Tower",
+  "date": "1963",
+  "p": [
+   -119.6,
+   5.859999999999999,
+   -21
+  ]
+ },
+ {
+  "name": "Three Tower",
+  "date": "1966",
+  "p": [
+   -20.5,
+   21.7025,
+   172.5
+  ]
+ },
+ {
+  "name": "Storage and Maintenance Building",
+  "date": "1952",
+  "p": [
+   6,
+   8,
+   -47
+  ]
+ },
+ {
+  "name": "Shops",
+  "date": "c.1926 and 2004",
+  "p": [
+   43,
+   9,
+   -45
+  ]
+ },
+ {
+  "name": "Armory",
+  "date": "1950",
+  "p": [
+   -135.2,
+   4,
+   30.6
+  ]
+ },
+ {
+  "name": "Pump House",
+  "date": "1933",
+  "p": [
+   -107.4,
+   2.5,
+   37.8
+  ]
+ },
+ {
+  "name": "Kennel",
+  "date": "by 1962",
+  "p": [
+   11.6,
+   6,
+   -95.6
+  ]
+ },
+ {
+  "name": "Fifth Street",
+  "date": "",
+  "p": [
+   -40,
+   2,
+   -55
+  ]
+ },
+ {
+  "name": "Staff cottages",
+  "date": "1950s",
+  "p": [
+   -102,
+   4,
+   138
+  ]
+ },
+ {
+  "name": "Hill Units",
+  "date": "1981",
+  "p": [
+   150,
+   22,
+   76
+  ]
+ },
+ {
+  "name": "Unit 12",
+  "date": "1982",
+  "p": [
+   237,
+   21,
+   41
+  ]
+ },
+ {
+  "name": "Unit 13",
+  "date": "1988",
+  "p": [
+   240,
+   22,
+   105
+  ]
+ },
+ {
+  "name": "Warm Springs Correctional Center",
+  "date": "1964",
+  "p": [
+   -52,
+   9,
+   352
+  ]
+ },
+ {
+  "name": "Housing Unit 2",
+  "date": "by 1979",
+  "p": [
+   61,
+   10.486503409295944,
+   378
+  ]
+ },
+ {
+  "name": "Housing Unit 4",
+  "date": "1998",
+  "p": [
+   182,
+   12,
+   333
+  ]
+ },
+ {
+  "name": "Core services",
+  "date": "1981",
+  "p": [
+   113,
+   12.218744535653709,
+   435
+  ]
+ }
+]

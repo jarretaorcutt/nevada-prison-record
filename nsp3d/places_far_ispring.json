@@ -1,0 +1,234 @@
+{
+"key": "ispring",
+"name": "The land around Indian Springs",
+"off": [
+442875.13,
+-140979.86
+],
+"tile": [
+382902.46371162793,
+502847.7962883706,
+-200339.40772890515,
+-81620.31227109455
+],
+"hole": [
+439675.1291090772,
+446075.1291090772,
+-143379.86176992813,
+-138579.86176992813
+],
+"labels": [
+{
+"name": "Charleston Peak",
+"date": "11,920 ft",
+"p": [
+442170.6,
+2190.5,
+170225.7
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 29.3,
+"ele": 3633,
+"osm_ele": "3632"
+},
+{
+"name": "McFarland Peak",
+"date": "10,760 ft",
+"p": [
+436800.6,
+1856.1,
+164027.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 23.8,
+"ele": 3279,
+"osm_ele": "3266"
+},
+{
+"name": "Harris Mountain",
+"date": "10,020 ft",
+"p": [
+450408.4,
+1609.1,
+170585.9
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 30.5,
+"ele": 3053,
+"osm_ele": "3052"
+},
+{
+"name": "Hayford Peak",
+"date": "9,910 ft",
+"p": [
+467697.9,
+1546.5,
+114165.5
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 36.5,
+"ele": 3022,
+"osm_ele": "2997"
+},
+{
+"name": "Sheep Peak",
+"date": "9,750 ft",
+"p": [
+466708.2,
+1526.6,
+123412.4
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 29.6,
+"ele": 2972,
+"osm_ele": "2936"
+},
+{
+"name": "Angel Peak",
+"date": "8,870 ft",
+"p": [
+450282.9,
+1293.1,
+161438.8
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 21.8,
+"ele": 2704,
+"osm_ele": "2704"
+},
+{
+"name": "Independence Peak",
+"date": "8,470 ft",
+"p": [
+416219.0,
+1114.1,
+161050.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 33.4,
+"ele": 2582,
+"osm_ele": "2550"
+},
+{
+"name": "La Madre Mountain",
+"date": "8,150 ft",
+"p": [
+464208.4,
+1007.3,
+168552.3
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 34.9,
+"ele": 2485,
+"osm_ele": "2465"
+},
+{
+"name": "Mine Peak",
+"date": "7,740 ft",
+"p": [
+426350.9,
+910.4,
+161832.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 26.6,
+"ele": 2359,
+"osm_ele": "2320"
+},
+{
+"name": "Quartzite Mountain",
+"date": "7,130 ft",
+"p": [
+483438.8,
+663.2,
+126449.5
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 43.1,
+"ele": 2172,
+"osm_ele": "2152"
+},
+{
+"name": "Saddle Mountain",
+"date": "7,050 ft",
+"p": [
+456619.0,
+636.0,
+99984.2
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 43.2,
+"ele": 2148,
+"osm_ele": "2127"
+},
+{
+"name": "Gass Peak",
+"date": "6,940 ft",
+"p": [
+479830.3,
+640.7,
+139999.0
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 37.0,
+"ele": 2116,
+"osm_ele": "2111"
+},
+{
+"name": "Rainbow Mountain",
+"date": "6,830 ft",
+"p": [
+465928.0,
+552.1,
+180363.9
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 45.6,
+"ele": 2082,
+"osm_ele": "2075"
+},
+{
+"name": "Aysees Peak",
+"date": "6,260 ft",
+"p": [
+408676.2,
+386.1,
+109429.1
+],
+"id": null,
+"kind": "peak",
+"sub": "peak",
+"km": 46.5,
+"ele": 1909,
+"osm_ele": "1904"
+}
+],
+"credit": "Elevation: USGS 3DEP. Aerial: USDA NAIP. Names: OpenStreetMap contributors (ODbL).",
+"note": "NAIP has no photo over most of the test range in the north: the colour there is estimated from the elevation."
+}

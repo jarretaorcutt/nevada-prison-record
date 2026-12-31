@@ -1,0 +1,38 @@
+/* v79: the 3D journey at the top of every page. Its length is set in the page, by the number of stops */
+#jy{--pad:clamp(18px,4vw,64px);background:#eef2f1;position:relative}#jy>.hd{position:relative;z-index:6}#jy>.hd:has(.mn[open]){background:#eef2f1;border-bottom:3px solid #15181a}
+#jj{position:relative;margin-top:calc(-1*var(--hh,72px))}html:not(.js) #jj,.jflat #jj{display:none}
+#jstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}#jstage.drag{cursor:grabbing}
+#jstage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.jh{position:absolute;inset:0 0 auto;z-index:4;padding:0 var(--pad);display:flex;align-items:center;gap:0 24px;height:56px;visibility:hidden}.jh nav{display:flex;gap:0 24px}.jh .br{font-size:21px;white-space:nowrap}
+.jh button,.jh .jall{min-height:44px;font-weight:500;font-size:16px;white-space:nowrap}.jh button:hover,.jh button[aria-current=step]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.jall{font-weight:600;text-decoration:underline;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center;justify-self:start;pointer-events:auto}
+#jbar{position:absolute;left:0;top:55px;height:3px;width:100%;z-index:4}
+.jp{position:absolute;inset:0;pointer-events:none;z-index:2;will-change:transform}.jt{position:absolute;left:var(--pad);top:clamp(76px,10.5vh,116px);width:min(640px,52vw);display:grid;gap:12px}
+.jt h2{font-weight:500;letter-spacing:-.015em;text-wrap:balance;font-size:clamp(34px,4.3vw,64px);line-height:1.04}.jt p{max-width:35em;text-wrap:pretty}.jt .ju{font-weight:600}
+#jp0 .jt{width:min(900px,86vw);gap:18px;top:calc(var(--hh,72px) + 26px)}#jp0 h2{font-size:clamp(44px,6.6vw,104px);line-height:.98}#jp0 p{font-size:19px;max-width:31em}
+.jr{position:absolute;right:var(--pad);top:clamp(76px,10.5vh,116px);text-align:right;font-variant-numeric:tabular-nums;width:min(520px,40vw)}
+.jr output{display:block;font-weight:600;font-size:clamp(40px,4.9vw,78px);line-height:1.02;letter-spacing:-.04em;white-space:nowrap}.jr label{display:block;font-weight:600;font-size:19px}.jr small{display:block;font-size:15px;line-height:1.4;margin-top:2px}
+.jr input{width:min(260px,100%);height:32px;margin:0;accent-color:#15181a;cursor:ew-resize;pointer-events:auto}.js_{font-size:15px;line-height:1.3;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 18px;margin-top:4px}.js_ a{pointer-events:auto;padding:4px 0;text-underline-offset:3px}
+#jnx{position:absolute;right:var(--pad);bottom:16px;z-index:4;min-height:44px;padding:0 20px;background:#15181a;color:#fff;font-weight:600;font-size:16px}#jnx:hover span{text-decoration:underline;text-underline-offset:4px}
+#jstage :focus-visible{outline:3px solid #15181a;outline-offset:3px}
+@media(max-width:1180px){.jh nav{display:none}.jh .br{margin-right:auto}}.jh .br{margin-right:auto}
+@media(max-width:760px){.jt,#jp0 .jt{width:auto;right:var(--pad);top:68px;gap:6px}.jt p{font-size:15.5px;line-height:1.4}#jp0 .jt{gap:12px;top:calc(var(--hh,116px) + 10px);bottom:112px;grid-template-rows:auto auto 1fr;align-content:start}#jp0 p{font-size:16.5px}#jp0 .jall{align-self:end}
+.jr{top:auto;bottom:66px;left:var(--pad);width:auto;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:0 16px;align-items:end}.jr output{font-size:40px;grid-row:2;grid-column:1}.jr label{font-size:16px;grid-row:2;grid-column:2;line-height:1.2}.jr input{grid-column:1/-1;grid-row:3;width:100%}.jr small{display:none}.js_{grid-column:1/-1;grid-row:1;justify-content:flex-start;gap:0 16px;font-size:14px;margin:0}.js_ span{display:none}
+#jnx{left:var(--pad);right:var(--pad);text-align:center}}
+.js_ .jo{order:9;flex-basis:100%;justify-content:flex-end;font-weight:600;font-size:18px;text-decoration:underline;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center;justify-self:start;pointer-events:auto}
+@media(max-width:760px){.js_ .jo{order:0;flex-basis:auto;min-height:0;font-size:15px}}
+/* a short laptop window */
+@media(min-width:761px) and (max-height:700px){#jp0 h2{font-size:44px}#jp0 .jt{width:min(40vw,520px)}}
+/* a phone held sideways: the chart gets the room; the full text and source are with the charts below */
+@media(max-height:560px) and (min-width:761px){.jt{top:62px;gap:2px;width:56vw}.jt h2{font-size:24px}.jt p:not(.ju){display:none}.jt .ju{font-size:14px}#jp0 .jt{top:calc(var(--hh,72px) + 8px);gap:4px}#jp0 h2{font-size:34px}#jp0 p{display:none}.jr{top:60px;display:grid;grid-template-columns:auto auto;justify-content:end;align-items:baseline;gap:0 12px}.jr output{font-size:28px;grid-column:2;grid-row:1}.jr label{font-size:15px;grid-column:1;grid-row:1}.jr input{grid-column:1/-1;justify-self:end;height:26px}.jr small,.js_{display:none}#jnx{bottom:8px;right:auto;left:var(--pad)}}
+/* v81: a strand that stands for a page of its own links to it from the opening too */
+.jin{font-weight:600;font-size:20px;text-decoration:underline;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center;justify-self:start;pointer-events:auto}#jp0 .jt:has(.jin){gap:10px}
+@media(max-width:760px){#jp0 .jt:has(.jin){grid-template-rows:auto auto auto 1fr}.jin{font-size:17px}}
+
+/* the strands: one screen, moved by the buttons */
+#jj,#hf+#jj{margin-top:0;--hh:56px;height:calc(100svh - var(--bar))!important;min-height:480px}#jstage{position:relative;height:100%}
+.jh{visibility:visible;opacity:1}.jh .jn{font-weight:600;font-size:16px;margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}.jh nav{gap:0 17px}
+#jbk{display:grid;place-content:center;position:absolute;left:var(--pad);bottom:16px;z-index:4;min-height:44px;padding:0 20px;background:#fff;border:2px solid #15181a;color:#15181a;font-weight:600;font-size:16px}#jbk[hidden]{display:none}#jbk:hover{text-decoration:underline;text-underline-offset:4px}#jnx{min-height:48px;padding:0 26px}
+@media(max-width:760px){#jbk{min-height:48px;width:96px;padding:0}#jnx{left:calc(var(--pad) + 104px)}#jp0~#jnx{left:calc(var(--pad) + 104px)}#jstage:has(#jbk[hidden]) #jnx{left:var(--pad)}}
+@media(max-height:560px) and (min-width:761px){#jnx{left:auto;right:var(--pad)}#jj,#hf+#jj{min-height:360px}}
+@media(min-width:1100px){html.sideon .pg{--pad:clamp(18px,3vw,48px)}html.sideon .jt{width:min(620px,calc((100vw - 288px)*.52))}html.sideon .jr{width:min(480px,calc((100vw - 288px)*.36))}html.sideon .jt h2{font-size:clamp(32px,3.6vw,60px)}html.sideon #jp0 .jt{width:min(820px,calc((100vw - 288px)*.86))}}
